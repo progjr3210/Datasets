@@ -1,0 +1,1001 @@
+ID;checking_status;credit_history;duration;credit_amount;installment_commitment;residence_since;age;existing_credits;num_dependents;class;credit_score;monthly_income;years_employed;risk_level;loan_amount;payment_history_score;owns_house;has_car;digital_behavior_score;fraud_risk
+1;<0;critical/other existing credit;6;1169;4;4;67;2;1;good;402;24725;21;high;67914;41;no;no;70;normal
+2;0<=X<200;existing paid;48;5951;2;2;22;1;1;bad;735;14075;18;low;68055;70;no;no;85;normal
+3;no checking;critical/other existing credit;12;2096;2;3;49;1;2;good;570;2822;6;medium;88697;94;no;no;57;normal
+4;<0;existing paid;44;8405;2;4;45;1;2;good;406;17188;2;high;107239;50;no;yes;39;high
+5;<0;delayed previously;25;5193;3;4;53;2;2;bad;371;9241;4;high;124106;67;no;yes;88;normal
+6;no checking;existing paid;36;9055;2;4;35;1;2;good;320;17925;8;high;6355;85;yes;no;33;normal
+7;no checking;existing paid;24;2835;3;4;53;1;1;good;421;19658;12;high;55120;71;no;no;59;normal
+8;0<=X<200;existing paid;36;6948;2;2;35;1;1;good;766;9192;13;low;39342;44;yes;yes;18;high
+9;no checking;existing paid;12;3059;2;4;61;1;1;good;514;16846;12;high;3257;77;no;yes;56;normal
+10;0<=X<200;critical/other existing credit;30;5234;4;2;28;2;1;bad;630;18229;8;medium;28364;49;no;yes;92;normal
+11;0<=X<200;existing paid;12;1295;3;1;25;1;1;bad;758;5463;18;low;112715;79;no;yes;57;normal
+12;<0;existing paid;48;4308;3;4;24;1;1;bad;387;15260;29;high;27654;85;no;no;96;normal
+13;0<=X<200;existing paid;12;1567;1;1;22;1;1;good;672;23720;10;medium;82423;63;yes;no;76;normal
+14;<0;critical/other existing credit;24;1199;4;4;60;2;1;bad;399;16356;33;high;30320;74;yes;yes;48;normal
+15;<0;existing paid;15;1403;2;4;28;1;1;good;430;9846;31;high;21808;83;no;yes;42;normal
+16;<0;existing paid;24;1282;4;2;32;1;1;bad;608;12864;6;medium;53389;87;yes;yes;27;normal
+17;no checking;critical/other existing credit;24;2424;4;4;53;2;1;good;643;4169;28;medium;119581;99;no;yes;74;normal
+18;<0;no credits/all paid;30;8072;2;3;25;3;1;good;791;4228;20;low;128927;62;no;yes;52;normal
+19;0<=X<200;existing paid;25;13414;4;2;44;1;1;bad;713;20265;20;low;35773;56;yes;yes;42;normal
+20;no checking;existing paid;24;3430;3;2;31;1;2;good;685;4829;14;medium;77396;40;yes;no;32;high
+21;no checking;critical/other existing credit;9;2134;4;4;48;3;1;good;491;21809;18;high;108692;94;no;no;26;normal
+22;<0;existing paid;6;2647;2;3;44;1;2;good;576;4267;14;medium;58505;70;no;no;25;normal
+23;<0;critical/other existing credit;10;2241;1;3;48;2;2;good;460;7141;19;high;86896;70;yes;yes;75;normal
+24;0<=X<200;critical/other existing credit;12;1804;3;4;44;1;1;good;759;18970;22;low;19135;81;no;yes;23;normal
+25;no checking;critical/other existing credit;10;2069;2;1;26;2;1;good;613;20450;24;medium;91887;96;yes;yes;98;normal
+26;<0;existing paid;6;1374;1;2;36;1;1;good;321;22372;19;high;123118;94;no;no;57;normal
+27;no checking;no credits/all paid;6;426;4;4;39;1;1;good;552;12755;25;medium;48377;81;no;yes;52;normal
+28;>=200;all paid;12;409;3;3;42;2;1;good;774;23074;5;low;63491;92;yes;yes;87;normal
+29;0<=X<200;existing paid;7;2415;3;2;34;1;1;good;358;14281;7;high;59283;95;yes;no;93;normal
+30;<0;delayed previously;60;6836;3;4;63;2;1;bad;810;21708;29;low;17923;73;yes;yes;31;normal
+31;0<=X<200;existing paid;18;1913;3;3;36;1;1;good;775;21434;11;low;48591;48;no;no;64;normal
+32;<0;existing paid;24;4020;2;2;27;1;1;good;489;22999;1;high;63261;61;no;no;71;normal
+33;0<=X<200;existing paid;18;5866;2;2;30;2;1;good;543;8019;5;high;55336;52;no;yes;33;high
+34;no checking;critical/other existing credit;12;1264;4;4;57;1;1;good;804;12246;8;low;75083;64;no;no;85;normal
+35;>=200;existing paid;12;1474;4;1;33;1;1;good;430;18917;34;high;61948;87;yes;yes;2;normal
+36;0<=X<200;critical/other existing credit;45;4746;4;2;25;2;1;bad;784;21734;20;low;27672;57;no;no;18;normal
+37;no checking;critical/other existing credit;48;6110;1;3;31;1;1;good;320;24350;33;high;5213;90;no;yes;47;normal
+38;>=200;existing paid;18;2100;4;2;37;1;1;bad;466;3911;20;high;142365;51;no;no;33;high
+39;>=200;existing paid;10;1225;2;2;37;1;1;good;573;6053;17;medium;63507;79;yes;yes;98;normal
+40;0<=X<200;existing paid;9;458;4;3;24;1;1;good;687;23796;11;medium;58134;56;no;no;84;normal
+41;no checking;existing paid;30;2333;4;2;30;1;1;good;615;22992;21;medium;134172;54;no;no;35;high
+42;0<=X<200;existing paid;12;1158;3;1;26;1;1;good;313;8915;5;high;29172;81;yes;no;51;normal
+43;0<=X<200;delayed previously;18;6204;2;4;44;1;2;good;541;10142;31;high;21132;54;no;yes;18;high
+44;<0;critical/other existing credit;30;6187;1;4;24;2;1;good;645;16707;29;medium;19199;54;no;yes;88;normal
+45;<0;critical/other existing credit;50;6551;4;4;58;2;1;bad;639;17026;11;medium;37609;94;yes;no;72;normal
+46;no checking;critical/other existing credit;11;1393;4;4;35;2;1;good;391;2962;33;high;140088;78;no;yes;30;normal
+47;no checking;existing paid;36;2299;4;4;39;1;1;good;666;17050;29;medium;32881;52;no;no;44;normal
+48;<0;existing paid;6;1352;1;2;23;1;1;good;754;13312;23;low;25472;56;no;yes;53;normal
+49;no checking;critical/other existing credit;11;7228;1;4;39;2;1;good;727;24685;4;low;55131;71;yes;no;10;normal
+50;no checking;existing paid;12;2073;4;2;28;1;1;good;808;13852;17;low;13828;48;no;yes;87;normal
+51;0<=X<200;delayed previously;24;2333;4;2;29;1;1;good;334;7322;18;high;97664;79;no;no;52;normal
+52;0<=X<200;delayed previously;27;5965;1;2;30;2;1;good;505;1681;8;high;133473;59;yes;no;49;normal
+53;no checking;existing paid;12;1262;3;2;25;1;1;good;380;15736;3;high;16193;65;yes;no;11;normal
+54;no checking;existing paid;18;3378;2;1;31;1;1;good;687;1353;27;medium;103518;66;no;no;66;normal
+55;0<=X<200;delayed previously;36;2225;4;4;57;2;1;bad;301;8817;4;high;20611;60;no;yes;58;normal
+56;no checking;all paid;6;783;1;2;26;1;2;good;689;2724;21;medium;144022;57;no;no;90;normal
+57;0<=X<200;existing paid;12;6468;2;1;52;1;1;bad;405;3320;33;high;77240;52;no;yes;36;high
+58;no checking;critical/other existing credit;36;9566;2;2;31;2;1;good;776;16248;31;low;3745;55;yes;yes;33;normal
+59;>=200;existing paid;18;1961;3;2;23;1;1;good;701;3543;10;low;56243;48;no;no;47;normal
+60;<0;critical/other existing credit;36;6229;4;4;23;2;1;bad;461;6336;30;high;4866;51;yes;yes;13;high
+61;0<=X<200;existing paid;9;1483;2;1;27;1;1;good;501;23344;0;high;129681;83;yes;yes;40;normal
+62;0<=X<200;critical/other existing credit;15;1537;4;4;50;2;1;good;569;2440;1;medium;72354;77;no;yes;89;normal
+63;0<=X<200;no credits/all paid;36;1953;4;4;61;1;1;bad;570;1260;21;medium;52374;58;no;no;68;normal
+64;0<=X<200;no credits/all paid;48;14421;2;2;25;1;1;bad;755;10330;13;low;115397;99;yes;yes;42;normal
+65;no checking;existing paid;24;3181;4;4;26;1;1;good;761;19223;14;low;125577;46;yes;yes;19;high
+66;no checking;existing paid;27;5190;4;4;48;4;2;good;551;23769;20;medium;82029;96;no;no;82;normal
+67;no checking;existing paid;12;2171;2;2;29;1;1;good;595;13512;7;medium;94574;74;yes;no;94;normal
+68;0<=X<200;existing paid;12;1007;4;1;22;1;1;good;637;14550;7;medium;31431;87;no;yes;19;normal
+69;no checking;existing paid;36;1819;4;4;37;1;1;bad;352;13618;17;high;149980;57;no;no;58;normal
+70;no checking;existing paid;36;2394;4;4;25;1;1;good;516;2452;26;high;30336;55;yes;yes;23;normal
+71;no checking;existing paid;36;8133;1;2;30;1;1;good;487;21787;22;high;41992;94;yes;yes;54;normal
+72;no checking;critical/other existing credit;7;730;4;2;46;2;1;good;679;9563;10;medium;56350;78;no;yes;80;normal
+73;<0;critical/other existing credit;8;1164;3;4;51;2;2;good;792;10850;15;low;70561;43;yes;no;65;normal
+74;0<=X<200;critical/other existing credit;42;5954;2;1;41;2;1;good;340;21133;6;high;52955;98;no;yes;12;normal
+75;<0;existing paid;36;1977;4;4;40;1;1;bad;456;21781;3;high;62240;64;no;no;24;normal
+76;<0;critical/other existing credit;12;1526;4;4;66;2;1;good;314;24593;27;high;138227;71;no;no;34;normal
+77;<0;existing paid;42;3965;4;3;34;1;1;bad;364;24251;9;high;47607;79;yes;yes;53;normal
+78;0<=X<200;delayed previously;11;4771;2;4;51;1;1;good;820;19906;6;low;53870;52;no;no;8;high
+79;no checking;no credits/all paid;54;9436;2;2;39;1;2;good;643;17514;24;medium;65110;84;no;no;18;normal
+80;0<=X<200;existing paid;30;3832;2;1;22;1;1;good;428;5290;22;high;117895;56;no;no;57;normal
+81;no checking;existing paid;25;6337;1;1;44;2;1;bad;771;8160;22;low;5426;88;no;no;5;normal
+82;no checking;existing paid;15;1213;4;3;47;1;1;good;362;4204;8;high;28606;76;no;no;26;normal
+83;no checking;existing paid;18;1568;3;4;24;1;1;good;438;22720;8;high;29151;45;no;yes;30;high
+84;<0;existing paid;24;1755;4;4;58;1;1;good;798;17913;8;low;12308;58;no;no;54;normal
+85;<0;existing paid;10;2315;3;4;52;1;1;good;691;4840;6;medium;91306;52;no;yes;13;high
+86;no checking;critical/other existing credit;12;1412;4;2;29;2;1;good;718;21691;23;low;107984;96;no;yes;83;normal
+87;0<=X<200;critical/other existing credit;18;1295;4;1;27;2;1;good;588;2541;30;medium;3204;99;no;yes;29;normal
+88;0<=X<200;existing paid;38;13449;1;4;47;1;2;bad;678;13055;25;medium;93769;65;no;yes;3;normal
+89;<0;existing paid;18;2249;4;3;30;1;2;good;789;1538;28;low;88265;53;yes;yes;90;normal
+90;<0;no credits/all paid;12;1108;4;3;28;2;1;bad;530;7095;14;high;32131;70;no;yes;58;normal
+91;no checking;critical/other existing credit;12;618;4;4;56;1;1;good;340;13454;23;high;53428;93;no;no;76;normal
+92;<0;critical/other existing credit;12;1409;4;3;54;1;1;good;327;20292;12;high;34870;43;no;no;2;high
+93;no checking;critical/other existing credit;12;797;4;3;33;1;2;bad;434;12544;18;high;104547;99;yes;no;75;normal
+94;>=200;critical/other existing credit;25;3857;4;4;20;2;1;good;500;2950;17;high;50067;78;no;yes;28;normal
+95;0<=X<200;existing paid;12;1318;4;4;54;1;1;good;332;23188;6;high;113217;47;yes;no;82;normal
+96;0<=X<200;no credits/all paid;54;15945;3;4;58;1;1;bad;347;3621;14;high;99934;64;no;no;77;normal
+97;no checking;critical/other existing credit;12;2012;4;2;61;1;1;good;802;8319;34;low;143980;52;no;no;86;normal
+98;0<=X<200;existing paid;18;2622;4;4;34;1;1;good;706;6519;9;low;75707;71;yes;yes;76;normal
+99;0<=X<200;critical/other existing credit;36;2337;4;4;36;1;1;good;398;17096;5;high;62215;98;no;no;2;normal
+100;0<=X<200;delayed previously;20;7057;3;4;36;2;2;good;846;24193;15;low;50429;77;yes;yes;7;normal
+101;no checking;existing paid;24;1469;4;4;41;1;1;good;761;22971;28;low;83152;77;yes;no;26;normal
+102;0<=X<200;existing paid;36;2323;4;4;24;1;1;good;304;13118;20;high;109048;95;no;yes;90;normal
+103;no checking;delayed previously;6;932;3;2;24;1;1;good;517;21577;24;high;139731;67;no;yes;88;normal
+104;0<=X<200;critical/other existing credit;9;1919;4;3;35;1;1;good;802;15049;7;low;78240;92;no;yes;76;normal
+105;no checking;existing paid;12;2445;2;4;26;1;1;good;697;6073;22;medium;114688;69;no;no;16;normal
+106;0<=X<200;critical/other existing credit;24;11938;2;3;39;2;2;bad;692;6006;11;medium;47473;42;yes;no;23;high
+107;no checking;all paid;18;6458;2;4;39;2;2;bad;506;9792;29;high;97762;67;yes;yes;40;normal
+108;0<=X<200;existing paid;12;6078;2;2;32;1;1;good;314;13382;22;high;107956;42;no;no;60;normal
+109;<0;existing paid;24;7721;1;2;30;1;1;good;760;23497;7;low;119452;84;yes;yes;73;normal
+110;0<=X<200;existing paid;14;1410;1;2;35;1;1;good;540;24708;2;high;127311;93;yes;yes;32;normal
+111;0<=X<200;delayed previously;6;1449;1;2;31;2;2;good;395;20741;2;high;8006;73;no;no;15;normal
+112;>=200;existing paid;15;392;4;4;23;1;1;good;784;17974;13;low;75218;55;yes;no;13;normal
+113;0<=X<200;existing paid;18;6260;3;3;28;1;1;good;706;13245;9;low;33430;61;yes;no;5;normal
+114;no checking;critical/other existing credit;36;7855;4;2;25;2;1;bad;530;5630;23;high;24091;71;no;yes;75;normal
+115;<0;existing paid;12;1680;3;1;35;1;1;good;470;10020;18;high;24989;100;yes;yes;74;normal
+116;no checking;critical/other existing credit;48;3578;4;1;47;1;1;good;840;5432;9;low;76451;77;no;no;52;normal
+117;<0;existing paid;42;7174;4;3;30;1;1;bad;335;12322;5;high;19990;47;yes;yes;77;normal
+118;<0;critical/other existing credit;10;2132;2;3;27;2;1;good;824;16223;4;low;91270;94;no;no;41;normal
+119;<0;critical/other existing credit;33;4281;1;4;23;2;1;bad;459;9207;30;high;81360;47;yes;yes;53;normal
+120;0<=X<200;critical/other existing credit;12;2366;3;3;36;1;1;good;542;19105;8;high;37081;96;yes;no;50;normal
+121;<0;existing paid;21;1835;3;2;25;2;1;bad;385;10218;23;high;143105;45;no;no;15;high
+122;no checking;critical/other existing credit;24;3868;4;2;41;2;1;good;327;2700;28;high;109272;53;no;yes;7;high
+123;no checking;existing paid;12;1768;3;2;24;1;1;good;639;7937;22;medium;17241;71;no;no;40;normal
+124;>=200;critical/other existing credit;10;833;4;4;63;2;1;good;630;4494;30;medium;125932;74;no;no;28;normal
+125;0<=X<200;existing paid;18;1924;4;3;27;1;1;bad;805;22669;14;low;6939;49;yes;yes;32;high
+126;<0;critical/other existing credit;12;2121;4;2;30;2;1;good;647;20003;34;medium;114000;42;yes;no;99;normal
+127;<0;existing paid;12;701;4;2;40;1;1;good;772;20626;5;low;36063;98;yes;yes;15;normal
+128;0<=X<200;existing paid;13;681;4;2;30;1;1;bad;530;5697;4;high;48118;51;no;no;100;normal
+129;0<=X<200;critical/other existing credit;12;1860;4;2;34;2;1;good;489;19050;23;high;85703;88;yes;yes;85;normal
+130;<0;critical/other existing credit;12;3499;3;2;29;2;1;bad;524;21145;33;high;129557;98;yes;no;70;normal
+131;0<=X<200;existing paid;48;8487;1;2;24;1;1;good;684;1814;28;medium;28076;70;no;no;65;normal
+132;<0;delayed previously;36;6887;4;3;29;1;1;bad;676;22976;3;medium;45605;68;no;no;4;normal
+133;no checking;existing paid;15;2708;2;3;27;2;1;good;582;10574;10;medium;85565;44;yes;no;11;high
+134;no checking;existing paid;18;1984;4;4;47;2;1;good;558;20807;33;medium;40121;91;no;yes;26;normal
+135;no checking;existing paid;60;10144;2;4;21;1;1;good;658;24722;9;medium;32433;64;yes;yes;61;normal
+136;no checking;critical/other existing credit;12;1240;4;2;38;2;1;good;755;3867;27;low;44309;80;yes;yes;37;normal
+137;no checking;delayed previously;27;8613;2;2;27;2;1;good;710;14609;29;low;68468;70;no;yes;23;normal
+138;0<=X<200;existing paid;12;766;4;3;66;1;1;bad;617;17714;17;medium;68293;60;yes;yes;93;normal
+139;0<=X<200;critical/other existing credit;15;2728;4;2;35;3;1;good;524;4183;14;high;97258;97;no;yes;85;normal
+140;>=200;existing paid;12;1881;2;2;44;1;1;good;533;21862;16;high;39405;59;no;yes;91;normal
+141;>=200;existing paid;6;709;2;2;27;1;1;good;673;24710;8;medium;44527;78;yes;no;40;normal
+142;0<=X<200;existing paid;36;4795;4;1;30;1;1;good;771;13851;31;low;78227;61;yes;no;77;normal
+143;<0;existing paid;27;3416;3;2;27;1;1;good;532;9430;16;high;132564;43;yes;no;23;high
+144;<0;existing paid;18;2462;2;2;22;1;1;bad;412;7840;31;high;140883;52;no;no;16;high
+145;no checking;critical/other existing credit;22;2440;4;4;23;1;1;good;796;12979;4;low;94344;84;yes;yes;94;normal
+146;0<=X<200;all paid;48;3566;4;2;30;1;1;good;741;23052;35;low;48153;81;no;yes;61;normal
+147;<0;critical/other existing credit;6;860;1;4;39;2;1;good;567;16517;16;medium;109042;89;no;yes;68;normal
+148;no checking;critical/other existing credit;12;682;4;3;51;2;1;good;809;18504;2;low;55110;88;yes;no;80;normal
+149;<0;critical/other existing credit;36;5371;3;2;28;2;1;good;685;8764;1;medium;146051;59;no;yes;31;normal
+150;no checking;critical/other existing credit;18;1582;4;4;46;2;1;good;686;16720;26;medium;29328;91;yes;no;53;normal
+151;no checking;existing paid;6;1346;2;4;42;1;2;good;412;14937;23;high;113911;52;yes;yes;25;high
+152;no checking;existing paid;10;1924;1;4;38;1;1;good;380;10523;28;high;13867;56;yes;yes;44;normal
+153;>=200;existing paid;36;5848;4;1;24;1;1;good;412;16429;4;high;60234;93;yes;yes;12;normal
+154;0<=X<200;critical/other existing credit;25;8273;2;4;29;1;1;good;301;12913;1;high;26851;75;yes;yes;90;normal
+155;0<=X<200;delayed previously;24;6967;4;4;36;1;1;good;519;9702;18;high;32279;72;yes;no;97;normal
+156;<0;existing paid;12;1282;2;4;20;1;1;bad;524;20825;14;high;74402;40;yes;no;92;normal
+157;<0;critical/other existing credit;9;1288;3;4;48;2;2;good;684;1745;16;medium;16449;54;no;yes;9;high
+158;<0;all paid;12;339;4;1;45;1;1;good;702;5546;35;low;77221;52;yes;no;12;high
+159;0<=X<200;existing paid;24;3512;2;3;38;2;1;good;429;11196;34;high;90080;56;no;yes;69;normal
+160;no checking;critical/other existing credit;6;2024;1;2;34;2;2;good;352;16975;33;high;6451;63;no;yes;54;normal
+161;no checking;critical/other existing credit;24;2872;3;4;36;1;2;good;715;15119;27;low;88178;97;no;yes;54;normal
+162;no checking;critical/other existing credit;18;1055;4;1;30;2;1;good;546;5010;12;high;64761;47;yes;yes;28;high
+163;no checking;existing paid;15;1262;4;3;36;2;1;good;738;8406;14;low;39870;89;no;no;56;normal
+164;0<=X<200;existing paid;10;7793;2;4;70;1;1;good;502;10205;19;high;97566;66;no;yes;99;normal
+165;no checking;existing paid;36;909;4;4;36;1;1;good;483;17571;29;high;124749;84;yes;yes;69;normal
+166;no checking;existing paid;6;2978;1;2;32;1;1;good;422;13516;2;high;124765;62;yes;no;98;normal
+167;<0;existing paid;18;1131;4;2;33;1;1;bad;700;19616;15;medium;125881;85;no;yes;98;normal
+168;0<=X<200;existing paid;11;1577;4;1;20;1;1;good;593;9636;3;medium;129389;47;yes;no;77;normal
+169;no checking;existing paid;24;3972;2;4;25;1;1;good;579;14184;18;medium;26372;47;yes;yes;58;normal
+170;0<=X<200;critical/other existing credit;25;2063;4;4;31;2;1;bad;497;1471;32;high;4642;98;yes;yes;78;normal
+171;<0;no credits/all paid;15;950;4;3;33;2;2;bad;810;21095;27;low;35064;65;yes;yes;75;normal
+172;no checking;existing paid;12;763;4;1;26;1;1;good;443;19355;8;high;15122;86;no;yes;42;normal
+173;0<=X<200;delayed previously;24;2064;3;2;34;1;1;bad;500;11816;34;high;69431;98;yes;yes;38;normal
+174;0<=X<200;existing paid;8;1414;4;2;33;1;1;good;423;5561;23;high;56745;52;yes;yes;68;normal
+175;<0;delayed previously;21;3414;2;1;26;2;1;bad;486;8269;0;high;51081;78;yes;no;53;normal
+176;no checking;all paid;30;7485;4;1;53;1;1;bad;625;18504;9;medium;140783;76;no;yes;33;normal
+177;<0;existing paid;13;2748;2;1;42;1;1;good;763;4630;9;low;140271;88;no;no;71;normal
+178;<0;critical/other existing credit;6;338;4;4;52;2;1;good;648;22019;2;medium;77253;67;yes;no;56;normal
+179;no checking;existing paid;13;2093;4;2;31;2;2;good;702;13876;34;low;37191;64;yes;yes;72;normal
+180;<0;critical/other existing credit;21;571;4;4;65;2;1;good;645;12016;17;medium;11211;100;no;no;51;normal
+181;no checking;delayed previously;36;9572;1;1;28;2;1;bad;810;21344;31;low;112086;55;yes;yes;74;normal
+182;0<=X<200;delayed previously;36;4455;2;2;30;2;1;bad;446;3250;11;high;102971;94;yes;no;43;normal
+183;<0;all paid;21;1647;4;2;40;2;2;bad;447;12892;4;high;94783;41;no;yes;15;high
+184;no checking;critical/other existing credit;25;4028;4;4;50;1;1;good;788;2365;17;low;126681;93;yes;no;38;normal
+185;0<=X<200;critical/other existing credit;18;884;4;4;36;1;2;bad;850;3233;4;low;88893;57;yes;no;15;normal
+186;no checking;critical/other existing credit;15;1360;4;2;31;2;1;good;637;24051;17;medium;78960;56;no;yes;5;normal
+187;0<=X<200;all paid;9;5129;2;4;74;1;2;bad;772;1345;32;low;85388;69;no;no;93;normal
+188;0<=X<200;critical/other existing credit;16;1175;2;3;68;3;1;good;450;15469;18;high;23601;78;yes;yes;83;normal
+189;<0;existing paid;12;674;4;1;20;1;1;bad;714;21972;22;low;140227;52;no;yes;54;normal
+190;0<=X<200;no credits/all paid;18;3244;1;4;33;2;1;good;597;9032;6;medium;20710;71;yes;yes;51;normal
+191;no checking;existing paid;24;4591;2;3;54;3;1;bad;562;15486;2;medium;109714;89;yes;yes;10;normal
+192;0<=X<200;no credits/all paid;48;3844;4;4;34;1;2;bad;443;3832;4;high;129727;68;yes;yes;12;normal
+193;0<=X<200;existing paid;28;4175;4;2;36;1;2;bad;645;5694;21;medium;64227;85;no;no;4;normal
+194;no checking;existing paid;6;2108;2;2;29;1;1;good;301;16352;3;high;137039;69;no;no;95;normal
+195;0<=X<200;existing paid;45;3031;4;4;21;1;1;bad;603;10355;13;medium;85289;57;yes;no;18;normal
+196;0<=X<200;critical/other existing credit;9;1501;2;3;34;2;1;bad;553;11626;19;medium;6722;52;yes;yes;80;normal
+197;no checking;critical/other existing credit;6;1382;1;1;28;2;1;good;752;11433;14;low;82050;82;no;no;36;normal
+198;0<=X<200;existing paid;12;951;4;4;27;4;1;bad;336;3028;6;high;84596;60;no;no;25;normal
+199;0<=X<200;existing paid;24;2760;4;4;36;1;1;good;459;13460;10;high;67732;69;no;no;87;normal
+200;0<=X<200;delayed previously;18;4297;4;3;40;1;1;bad;308;10330;32;high;144369;60;yes;no;76;normal
+201;no checking;critical/other existing credit;9;936;4;2;52;2;1;good;532;6005;24;high;69323;87;no;no;98;normal
+202;<0;existing paid;12;1168;4;3;27;1;1;good;398;2006;17;high;24816;94;no;yes;36;normal
+203;no checking;delayed previously;27;5117;3;4;26;2;1;good;507;9402;0;high;41695;56;yes;yes;67;normal
+204;<0;existing paid;12;902;4;4;21;1;1;bad;430;3068;35;high;56841;79;yes;no;9;normal
+205;no checking;critical/other existing credit;12;1495;4;1;38;2;2;good;703;15761;24;low;129498;58;yes;yes;61;normal
+206;<0;critical/other existing credit;30;10623;3;4;38;3;2;good;451;16712;11;high;108096;91;no;yes;53;normal
+207;no checking;critical/other existing credit;12;1935;4;4;43;3;1;good;353;16099;31;high;93764;54;yes;no;18;high
+208;0<=X<200;critical/other existing credit;12;1424;4;3;26;1;1;good;419;23274;9;high;86744;48;yes;no;43;normal
+209;<0;existing paid;25;7004;2;2;21;1;1;good;719;17420;19;low;29482;91;yes;yes;35;normal
+210;no checking;existing paid;12;1413;3;2;55;1;1;good;721;17134;22;low;10171;49;yes;no;63;normal
+211;no checking;critical/other existing credit;9;3074;1;2;33;2;2;good;403;6629;8;high;101755;83;no;yes;98;normal
+212;no checking;existing paid;36;3835;2;4;45;1;1;good;553;10276;34;medium;109125;70;yes;yes;78;normal
+213;<0;no credits/all paid;27;5293;2;4;50;2;1;bad;526;4764;26;high;131722;92;no;no;4;normal
+214;>=200;delayed previously;30;1908;4;4;66;1;1;bad;411;2589;20;high;107082;62;no;yes;93;normal
+215;no checking;critical/other existing credit;36;3342;4;2;51;1;1;good;809;12793;6;low;4696;91;no;yes;41;normal
+216;0<=X<200;critical/other existing credit;6;932;1;3;39;2;1;good;772;8474;2;low;127310;69;yes;yes;45;normal
+217;<0;no credits/all paid;18;3104;3;1;31;1;1;good;398;18408;11;high;20149;72;no;no;50;normal
+218;>=200;existing paid;36;3913;2;2;23;1;1;good;452;19849;26;high;131064;96;yes;no;79;normal
+219;<0;existing paid;24;3021;2;2;24;1;1;good;637;18520;9;medium;54521;91;yes;no;28;normal
+220;no checking;existing paid;10;1364;2;4;64;1;1;good;462;11945;19;high;46740;48;yes;no;42;normal
+221;0<=X<200;existing paid;12;625;4;1;26;1;1;good;460;23986;26;high;107611;93;no;yes;80;normal
+222;<0;existing paid;12;1200;4;4;23;1;1;good;697;15399;4;medium;137028;86;yes;no;76;normal
+223;no checking;existing paid;12;707;4;2;30;2;1;good;576;21429;24;medium;67641;40;yes;no;69;normal
+224;no checking;delayed previously;24;2978;4;4;32;2;2;good;803;17076;3;low;64811;83;yes;no;98;normal
+225;no checking;existing paid;15;4657;3;2;30;1;1;good;691;19380;34;medium;64232;74;no;no;1;normal
+226;no checking;no credits/all paid;36;2613;4;2;27;2;1;good;434;9445;17;high;16417;50;no;yes;39;high
+227;0<=X<200;existing paid;48;10961;1;2;27;2;1;bad;494;8414;5;high;113492;73;no;yes;96;normal
+228;<0;existing paid;12;7865;4;4;53;1;1;bad;700;1926;12;medium;31099;55;yes;yes;90;normal
+229;no checking;existing paid;9;1478;4;2;22;1;1;bad;332;20320;14;high;144674;48;no;no;17;high
+230;<0;existing paid;24;3149;4;1;22;1;1;good;759;15032;26;low;119474;71;yes;no;91;normal
+231;>=200;existing paid;36;4210;4;2;26;1;1;bad;769;12562;26;low;10256;54;yes;yes;88;normal
+232;no checking;existing paid;9;2507;2;4;51;1;1;good;674;19497;21;medium;35681;51;no;no;35;high
+233;no checking;existing paid;12;2141;3;1;35;1;1;good;321;11306;4;high;92328;72;yes;no;46;normal
+234;0<=X<200;existing paid;18;866;4;2;25;1;1;good;337;8857;5;high;44361;84;no;yes;42;normal
+235;no checking;critical/other existing credit;4;1544;2;1;42;3;2;good;529;20050;3;high;35540;53;yes;yes;39;high
+236;<0;existing paid;24;1823;4;2;30;1;2;bad;664;24896;20;medium;85700;96;no;no;90;normal
+237;0<=X<200;existing paid;6;14555;1;2;23;1;1;bad;737;15751;31;low;79532;96;yes;no;49;normal
+238;0<=X<200;existing paid;21;2767;4;2;61;2;1;bad;582;9106;15;medium;128626;47;yes;no;62;normal
+239;no checking;critical/other existing credit;12;1291;4;2;35;2;1;good;326;22460;6;high;134943;47;yes;yes;38;high
+240;<0;existing paid;30;2522;1;3;39;1;2;good;525;8487;20;high;47002;66;yes;yes;23;normal
+241;<0;existing paid;24;915;4;2;29;1;1;bad;576;2092;28;medium;50812;51;yes;yes;22;high
+242;no checking;existing paid;6;1595;3;2;51;1;2;good;583;11422;26;medium;109946;40;no;yes;4;high
+243;<0;no credits/all paid;48;4605;3;4;24;2;2;bad;780;5875;31;low;67668;82;yes;no;49;normal
+244;no checking;critical/other existing credit;12;1185;3;2;27;2;1;good;752;3133;10;low;100003;79;no;yes;59;normal
+245;no checking;all paid;13;3676;4;3;35;1;2;good;815;18964;7;low;43998;81;no;yes;73;normal
+246;no checking;existing paid;24;1258;4;1;25;1;1;good;846;13073;31;low;105601;90;no;no;68;normal
+247;no checking;critical/other existing credit;12;717;4;4;52;3;1;good;491;18874;23;high;8812;50;yes;no;71;normal
+248;no checking;no credits/all paid;6;1204;4;1;35;1;1;good;348;19224;11;high;62844;78;yes;no;87;normal
+249;>=200;existing paid;24;1925;2;2;26;1;1;good;811;14439;26;low;134251;82;yes;yes;2;normal
+250;no checking;existing paid;18;433;3;4;22;1;1;bad;316;12074;28;high;75601;70;no;no;49;normal
+251;<0;critical/other existing credit;6;666;3;4;39;2;1;good;471;18802;22;high;140347;56;yes;no;88;normal
+252;>=200;existing paid;13;2400;1;2;46;1;1;good;519;6216;24;high;48857;72;yes;yes;95;normal
+253;0<=X<200;existing paid;30;2150;4;2;24;1;1;bad;457;24465;13;high;126555;71;no;yes;31;normal
+254;no checking;delayed previously;24;4151;2;3;35;2;1;good;776;14974;19;low;21700;97;no;no;40;normal
+255;0<=X<200;existing paid;9;2030;2;1;24;1;1;good;345;10952;18;high;94330;68;no;yes;48;normal
+256;0<=X<200;delayed previously;60;7418;1;1;27;1;1;good;672;18538;30;medium;145941;60;no;no;51;normal
+257;no checking;critical/other existing credit;24;2684;4;2;35;2;1;good;817;16785;29;low;64353;60;no;no;43;normal
+258;<0;all paid;12;2149;4;1;29;1;1;bad;398;8491;29;high;101772;79;no;yes;98;normal
+259;no checking;existing paid;15;3812;1;4;23;1;1;good;336;2174;0;high;92502;62;yes;no;55;normal
+260;no checking;critical/other existing credit;11;1154;4;4;57;3;1;good;579;5333;26;medium;114943;95;no;yes;88;normal
+261;<0;existing paid;12;1657;2;2;27;1;1;good;648;15863;27;medium;110850;45;yes;yes;49;normal
+262;<0;existing paid;24;1603;4;4;55;1;1;good;796;22954;24;low;46095;61;yes;yes;90;normal
+263;<0;critical/other existing credit;18;5302;2;4;36;3;1;good;601;5172;26;medium;146342;89;yes;no;80;normal
+264;no checking;critical/other existing credit;12;2748;2;4;57;3;1;good;480;6495;30;high;16523;77;no;yes;57;normal
+265;no checking;critical/other existing credit;10;1313;3;4;32;2;2;good;398;15113;16;high;63433;76;yes;yes;77;normal
+266;0<=X<200;existing paid;16;855;4;3;37;1;2;bad;415;10305;18;high;20991;84;no;no;15;normal
+267;no checking;critical/other existing credit;36;6304;4;4;36;2;1;good;490;9428;4;high;11775;90;no;no;27;normal
+268;no checking;existing paid;25;1635;4;3;38;1;1;good;552;11103;14;medium;85995;93;yes;no;68;normal
+269;<0;existing paid;14;8978;1;4;45;1;1;bad;460;4220;22;high;148745;47;no;no;80;normal
+270;no checking;existing paid;24;999;4;2;25;2;1;good;555;10187;27;medium;123808;80;yes;yes;64;normal
+271;no checking;existing paid;18;2662;4;3;32;1;1;good;622;21620;8;medium;138686;88;yes;yes;94;normal
+272;no checking;critical/other existing credit;12;1402;3;4;37;1;1;good;427;22652;5;high;8415;74;no;yes;30;normal
+273;0<=X<200;all paid;48;12169;4;4;36;1;1;good;317;14080;23;high;149036;90;yes;no;36;normal
+274;0<=X<200;existing paid;48;3060;4;4;28;2;1;bad;622;6433;0;medium;38044;50;yes;no;67;normal
+275;<0;existing paid;30;11998;1;1;34;1;1;bad;587;10716;6;medium;50976;63;yes;yes;86;normal
+276;no checking;existing paid;9;2697;1;2;32;1;2;good;454;15759;1;high;4832;88;no;no;86;normal
+277;no checking;critical/other existing credit;18;2404;2;2;26;2;1;good;789;17901;6;low;35148;60;yes;no;49;normal
+278;<0;existing paid;12;1262;2;4;49;1;1;good;685;3596;6;medium;113230;90;no;yes;76;normal
+279;no checking;existing paid;6;4611;1;4;32;1;1;bad;403;19746;14;high;86076;41;no;yes;55;normal
+280;no checking;existing paid;24;1901;4;4;29;1;1;good;692;20329;14;medium;39402;79;yes;no;85;normal
+281;no checking;critical/other existing credit;15;3368;3;4;23;2;1;good;545;2791;31;high;39578;58;yes;no;56;normal
+282;no checking;existing paid;12;1574;4;2;50;1;1;good;475;12503;18;high;91453;78;no;no;68;normal
+283;>=200;all paid;18;1445;4;4;49;1;1;good;338;7383;25;high;76715;67;no;yes;95;normal
+284;no checking;critical/other existing credit;15;1520;4;4;63;1;1;good;776;21514;4;low;112435;98;yes;yes;44;normal
+285;0<=X<200;critical/other existing credit;24;3878;4;2;37;1;1;good;837;2512;8;low;96742;56;yes;yes;31;normal
+286;<0;existing paid;47;10722;1;1;35;1;1;good;707;21895;25;low;46475;45;no;yes;58;normal
+287;<0;existing paid;48;4788;4;3;26;1;2;good;824;8514;2;low;61142;58;no;yes;87;normal
+288;0<=X<200;delayed previously;48;7582;2;4;31;1;1;good;805;19967;17;low;94526;95;no;no;53;normal
+289;0<=X<200;existing paid;12;1092;4;4;49;2;1;good;335;20823;21;high;52001;77;no;no;84;normal
+290;<0;delayed previously;24;1024;4;4;48;1;1;bad;319;3339;21;high;58649;67;no;no;79;normal
+291;no checking;existing paid;12;1076;2;2;26;1;1;good;620;15888;1;medium;145228;41;yes;yes;23;high
+292;0<=X<200;existing paid;36;9398;1;4;28;1;1;bad;811;19288;11;low;26711;77;no;yes;28;normal
+293;<0;critical/other existing credit;24;6419;2;4;44;2;2;good;699;8124;22;medium;31106;94;no;yes;16;normal
+294;>=200;critical/other existing credit;42;4796;4;4;56;1;1;good;770;1562;5;low;66458;76;yes;no;37;normal
+295;no checking;critical/other existing credit;48;7629;4;2;46;2;2;good;442;20188;24;high;148661;90;yes;yes;21;normal
+296;0<=X<200;existing paid;50;10621;1;2;26;1;1;bad;391;14681;26;high;131429;91;no;yes;79;normal
+297;no checking;existing paid;12;4675;1;4;20;1;1;good;653;21870;34;medium;102754;43;no;no;17;high
+298;no checking;existing paid;10;1287;4;2;45;1;1;good;350;4938;7;high;139286;61;yes;yes;37;normal
+299;no checking;existing paid;18;2515;3;4;43;1;1;good;489;3669;29;high;127479;65;no;no;77;normal
+300;0<=X<200;critical/other existing credit;21;2745;3;2;32;2;1;good;424;22379;18;high;137213;88;no;yes;19;normal
+301;no checking;existing paid;6;672;1;4;54;1;1;good;449;23734;13;high;29884;82;yes;yes;30;normal
+302;0<=X<200;no credits/all paid;36;3804;4;1;42;1;1;bad;613;17306;4;medium;3708;75;no;no;45;normal
+303;>=200;critical/other existing credit;24;1344;4;2;37;2;2;bad;641;18140;26;medium;19375;97;yes;no;18;normal
+304;<0;critical/other existing credit;10;1038;4;3;49;2;1;good;604;10217;8;medium;16088;52;yes;no;78;normal
+305;no checking;critical/other existing credit;48;10127;2;2;44;1;1;bad;353;4008;13;high;58615;91;yes;no;62;normal
+306;no checking;existing paid;6;1543;4;2;33;1;1;good;743;17570;2;low;111138;97;yes;no;36;normal
+307;no checking;existing paid;30;4811;2;4;24;1;1;good;563;22734;28;medium;11014;71;no;no;100;normal
+308;<0;existing paid;12;727;4;3;33;1;1;bad;352;16070;27;high;135345;56;yes;yes;84;normal
+309;0<=X<200;existing paid;8;1319;3;4;24;1;1;bad;304;13913;26;high;103842;80;no;yes;52;normal
+310;0<=X<200;existing paid;9;276;4;4;22;1;1;good;402;8761;10;high;79077;75;no;no;19;normal
+311;0<=X<200;existing paid;48;5381;3;4;40;1;1;good;495;3919;6;high;140784;94;no;yes;44;normal
+312;no checking;existing paid;24;5511;4;1;25;1;1;good;649;24090;22;medium;53874;99;no;no;7;normal
+313;>=200;existing paid;24;3749;2;4;26;1;1;good;346;12900;17;high;70087;85;no;yes;44;normal
+314;0<=X<200;existing paid;12;685;2;3;25;1;1;bad;568;4941;6;medium;13297;58;yes;no;68;normal
+315;>=200;existing paid;4;1494;1;2;29;1;2;good;669;10966;24;medium;28128;97;yes;yes;34;normal
+316;<0;all paid;36;2746;4;4;31;1;1;bad;405;5198;35;high;69368;99;yes;yes;66;normal
+317;<0;existing paid;12;708;2;3;38;1;2;good;419;19987;26;high;79958;74;yes;yes;69;normal
+318;0<=X<200;existing paid;24;4351;1;4;48;1;1;good;357;17277;26;high;33920;85;no;yes;55;normal
+319;no checking;critical/other existing credit;12;701;4;2;32;2;1;good;645;1494;33;medium;143228;79;yes;yes;10;normal
+320;<0;delayed previously;15;3643;1;4;27;2;1;good;773;11377;7;low;143180;95;no;no;96;normal
+321;0<=X<200;critical/other existing credit;30;4249;4;2;28;2;1;bad;416;22927;20;high;134872;98;no;no;42;normal
+322;<0;existing paid;24;1938;4;3;32;1;1;bad;426;11082;34;high;134682;67;yes;no;41;normal
+323;<0;existing paid;24;2910;2;1;34;1;1;good;692;2336;6;medium;78603;40;yes;yes;77;normal
+324;<0;existing paid;18;2659;4;2;28;1;1;good;357;3264;24;high;34872;81;yes;no;69;normal
+325;no checking;critical/other existing credit;18;1028;4;3;36;2;1;good;812;8209;20;low;11728;57;yes;yes;10;normal
+326;<0;critical/other existing credit;8;3398;1;4;39;2;1;good;395;14187;20;high;96102;87;no;yes;10;normal
+327;no checking;critical/other existing credit;12;5801;2;4;49;1;1;good;417;5743;24;high;123049;79;no;yes;91;normal
+328;no checking;existing paid;24;1525;4;3;34;1;2;good;787;2207;32;low;21583;72;yes;no;60;normal
+329;>=200;existing paid;36;4473;4;2;31;1;1;good;536;6645;27;high;86774;51;no;yes;51;normal
+330;0<=X<200;existing paid;6;1068;4;4;28;1;2;good;571;11906;2;medium;139335;47;no;no;21;high
+331;<0;critical/other existing credit;24;6615;2;4;75;2;1;good;488;15949;30;high;127374;63;no;no;8;normal
+332;no checking;critical/other existing credit;18;1864;4;2;30;2;1;bad;746;12918;8;low;92118;55;yes;yes;65;normal
+333;0<=X<200;existing paid;60;7408;4;2;24;1;1;bad;546;22936;13;high;66942;89;no;yes;92;normal
+334;no checking;critical/other existing credit;48;11590;2;4;24;2;1;bad;375;10639;16;high;14689;43;yes;no;78;normal
+335;<0;no credits/all paid;24;4110;3;4;23;2;2;bad;453;14481;17;high;34276;77;yes;no;85;normal
+336;<0;critical/other existing credit;6;3384;1;4;44;1;1;bad;734;2635;15;low;102968;83;no;no;30;normal
+337;0<=X<200;existing paid;13;2101;2;4;23;1;1;good;385;1771;33;high;14050;66;no;no;85;normal
+338;<0;existing paid;15;1275;4;2;24;1;1;bad;584;3582;25;medium;67216;48;yes;no;49;normal
+339;<0;existing paid;24;4169;4;4;28;1;1;good;519;6284;22;high;85040;86;no;no;9;normal
+340;0<=X<200;existing paid;10;1521;4;2;31;1;1;good;368;17861;2;high;22644;55;no;yes;17;normal
+341;0<=X<200;critical/other existing credit;24;5743;2;4;24;2;1;good;346;14707;32;high;63021;95;yes;no;69;normal
+342;<0;existing paid;21;3599;1;4;26;1;1;good;393;8259;32;high;43291;51;yes;no;58;normal
+343;0<=X<200;existing paid;18;3213;1;3;25;1;1;good;752;19471;27;low;133610;70;yes;no;57;normal
+344;0<=X<200;existing paid;18;4439;1;1;33;1;1;good;503;13971;0;high;42520;63;yes;no;62;normal
+345;>=200;existing paid;10;3949;1;1;37;1;2;good;517;18849;2;high;26675;94;no;yes;95;normal
+346;no checking;critical/other existing credit;15;1459;4;2;43;1;1;good;773;8691;8;low;1174;53;no;yes;52;normal
+347;0<=X<200;critical/other existing credit;13;882;4;4;23;2;1;good;731;15727;5;low;93268;84;yes;no;61;normal
+348;0<=X<200;existing paid;24;3758;1;4;23;1;1;good;640;18624;14;medium;35998;64;yes;no;40;normal
+349;no checking;delayed previously;6;1743;1;2;34;2;1;good;850;16059;32;low;144184;73;yes;no;38;normal
+350;0<=X<200;critical/other existing credit;9;1211;4;3;32;2;2;bad;588;9273;16;medium;106410;42;no;yes;43;normal
+351;no checking;existing paid;9;1236;1;4;23;1;1;good;553;10277;0;medium;76225;97;yes;yes;63;normal
+352;0<=X<200;existing paid;9;959;1;2;29;1;1;bad;656;20336;10;medium;45814;63;no;yes;19;normal
+353;no checking;critical/other existing credit;18;3229;2;4;38;1;1;good;322;22153;2;high;86091;93;yes;yes;100;normal
+354;<0;no credits/all paid;12;6199;4;2;28;2;1;bad;821;12583;1;low;51719;81;yes;yes;50;normal
+355;no checking;existing paid;10;727;4;4;46;1;1;good;399;17578;10;high;130887;48;yes;yes;33;high
+356;0<=X<200;existing paid;24;1246;4;2;23;1;1;bad;479;23937;10;high;34919;65;no;no;13;normal
+357;no checking;critical/other existing credit;12;2331;1;4;49;1;1;good;522;3553;28;high;74155;59;no;yes;78;normal
+358;no checking;delayed previously;36;4463;4;2;26;2;1;bad;741;5999;34;low;72569;79;no;yes;97;normal
+359;no checking;existing paid;12;776;4;2;28;1;1;good;624;18270;13;medium;42328;49;yes;no;62;normal
+360;<0;existing paid;30;2406;4;4;23;1;1;bad;815;22395;15;low;25618;58;no;yes;93;normal
+361;0<=X<200;existing paid;19;1321;4;4;61;1;1;good;315;13139;30;high;35675;42;no;no;43;normal
+362;>=200;existing paid;12;3399;2;3;37;1;1;good;635;22930;9;medium;19919;63;yes;yes;49;normal
+363;>=200;delayed previously;13;2396;2;2;36;2;1;good;557;22627;6;medium;5173;44;yes;no;36;high
+364;no checking;existing paid;6;1766;1;2;21;1;1;good;796;3628;30;low;110369;42;no;no;10;high
+365;<0;existing paid;19;2637;4;1;25;1;1;bad;459;22710;2;high;27400;97;no;no;95;normal
+366;no checking;existing paid;12;1542;2;4;36;1;1;good;774;12496;22;low;71305;66;no;no;6;normal
+367;no checking;critical/other existing credit;18;3850;3;1;27;2;1;good;679;9013;20;medium;89791;55;no;no;57;normal
+368;<0;existing paid;18;3650;1;4;22;1;1;good;844;15614;12;low;71533;88;yes;yes;1;normal
+369;<0;existing paid;36;3446;4;2;42;1;2;bad;726;13001;11;low;104591;54;yes;yes;71;normal
+370;0<=X<200;existing paid;19;3200;2;4;40;1;1;good;567;12945;27;medium;142650;74;yes;no;58;normal
+371;no checking;existing paid;36;3079;4;4;36;1;1;good;716;14225;3;low;132060;51;no;no;91;normal
+372;no checking;critical/other existing credit;18;6070;3;4;33;2;1;good;467;4556;8;high;40194;80;no;no;21;normal
+373;no checking;critical/other existing credit;10;2146;1;3;23;2;1;good;342;15488;26;high;110903;92;yes;yes;92;normal
+374;no checking;critical/other existing credit;60;13756;2;4;63;1;1;good;584;24850;19;medium;132461;83;yes;no;80;normal
+375;0<=X<200;all paid;63;15763;3;4;60;2;1;bad;696;7740;4;medium;100303;65;no;no;56;normal
+376;<0;all paid;50;8195;2;4;37;1;1;bad;311;17622;31;high;114903;86;no;no;87;normal
+377;no checking;delayed previously;18;2320;2;3;34;2;1;good;601;4542;14;medium;68391;73;yes;no;20;normal
+378;no checking;delayed previously;7;846;3;4;36;1;1;good;552;10278;29;medium;145866;62;yes;yes;54;normal
+379;0<=X<200;existing paid;36;14318;4;2;57;1;1;bad;798;4044;28;low;59002;70;yes;no;25;normal
+380;no checking;critical/other existing credit;6;362;4;4;52;2;1;good;334;11596;22;high;36531;89;no;no;28;normal
+381;<0;existing paid;20;2212;4;4;39;1;1;good;389;18682;17;high;5986;59;no;yes;5;normal
+382;0<=X<200;existing paid;18;12976;3;4;38;1;1;bad;717;24611;34;low;33298;51;no;no;21;high
+383;no checking;existing paid;22;1283;4;4;25;1;1;good;414;19407;5;high;2481;62;no;no;18;normal
+384;>=200;existing paid;12;1330;4;1;26;1;1;good;495;15198;25;high;57408;43;no;yes;47;normal
+385;no checking;delayed previously;31;4555;2;2;26;2;1;good;800;14461;7;low;122950;62;no;yes;70;normal
+386;no checking;critical/other existing credit;18;2238;2;1;25;2;1;good;792;20739;12;low;148907;87;yes;yes;57;normal
+387;no checking;existing paid;18;1126;4;2;21;1;1;good;374;4293;11;high;126355;94;yes;no;93;normal
+388;0<=X<200;critical/other existing credit;18;7374;4;4;40;2;1;good;712;12922;33;low;28798;87;no;no;19;normal
+389;0<=X<200;critical/other existing credit;15;2326;2;4;27;1;1;good;675;23242;34;medium;92649;40;yes;yes;97;normal
+390;no checking;existing paid;9;1449;3;2;27;2;1;good;719;21362;6;low;65887;93;no;yes;65;normal
+391;no checking;existing paid;18;1820;2;2;30;1;1;good;576;20480;1;medium;20477;64;yes;yes;3;normal
+392;0<=X<200;existing paid;12;983;1;4;19;1;1;good;693;12845;25;medium;149338;41;no;no;42;normal
+393;<0;existing paid;36;3249;2;4;39;1;2;good;756;16283;15;low;128815;69;yes;no;21;normal
+394;<0;critical/other existing credit;6;1957;1;4;31;1;1;good;491;2188;3;high;128426;42;yes;yes;99;normal
+395;no checking;critical/other existing credit;9;2566;2;3;31;1;1;good;398;21700;24;high;143961;97;no;no;40;normal
+396;0<=X<200;delayed previously;39;11760;2;3;32;1;1;good;847;7646;19;low;25335;60;no;yes;67;normal
+397;<0;existing paid;12;2578;3;4;55;1;1;good;395;17535;34;high;143326;64;yes;no;25;normal
+398;<0;critical/other existing credit;36;2348;3;2;46;2;1;good;489;21763;8;high;87610;59;yes;no;55;normal
+399;0<=X<200;existing paid;12;1223;1;1;46;2;1;bad;336;17333;14;high;12442;88;no;no;84;normal
+400;no checking;critical/other existing credit;24;1516;4;1;43;2;1;good;668;2882;19;medium;47289;91;yes;no;52;normal
+401;no checking;existing paid;18;1473;3;4;39;1;1;good;824;6826;28;low;54747;61;no;yes;44;normal
+402;0<=X<200;critical/other existing credit;18;1887;4;4;28;2;1;good;578;8624;19;medium;38327;60;no;no;98;normal
+403;no checking;delayed previously;24;8648;2;2;27;2;1;bad;516;14057;22;high;148271;100;yes;no;85;normal
+404;no checking;delayed previously;14;802;4;2;27;2;1;good;572;13355;8;medium;73827;72;no;yes;56;normal
+405;0<=X<200;delayed previously;18;2899;4;4;43;1;2;good;361;18517;30;high;107464;91;yes;no;55;normal
+406;0<=X<200;existing paid;24;2039;1;1;22;1;1;bad;641;21182;15;medium;132184;77;yes;yes;87;normal
+407;no checking;critical/other existing credit;25;2343;4;4;43;2;2;good;696;12625;5;medium;88051;100;no;yes;70;normal
+408;<0;existing paid;15;1053;4;2;27;1;1;good;318;3180;23;high;60722;54;yes;no;77;normal
+409;no checking;existing paid;24;3235;3;2;26;1;1;good;476;16722;8;high;93036;97;no;no;87;normal
+410;>=200;critical/other existing credit;12;939;4;2;28;3;1;bad;695;20640;3;medium;148595;97;no;yes;73;normal
+411;0<=X<200;existing paid;24;1967;4;4;20;1;1;good;744;10184;30;low;67960;85;no;yes;81;normal
+412;no checking;critical/other existing credit;33;7253;3;2;35;2;1;good;532;18375;16;high;20552;91;yes;yes;66;normal
+413;no checking;critical/other existing credit;12;2292;4;2;42;2;1;bad;375;17083;26;high;142880;54;no;no;19;high
+414;no checking;existing paid;10;1597;3;2;40;1;2;good;564;6590;10;medium;1887;85;yes;yes;83;normal
+415;<0;existing paid;24;1381;4;2;35;1;1;bad;754;24219;28;low;32802;64;no;yes;7;normal
+416;no checking;critical/other existing credit;36;5842;2;2;35;2;2;good;683;19839;4;medium;86024;60;no;yes;63;normal
+417;<0;existing paid;13;2750;4;1;33;1;2;bad;805;21194;12;low;119639;63;no;no;42;normal
+418;<0;delayed previously;18;8471;1;2;23;2;1;good;666;2807;34;medium;119248;96;yes;yes;42;normal
+419;no checking;existing paid;21;2782;1;2;31;1;1;good;443;22763;28;high;82938;97;yes;no;59;normal
+420;0<=X<200;existing paid;18;1042;4;2;33;1;1;bad;368;7773;17;high;123746;44;no;no;20;high
+421;no checking;existing paid;15;3186;2;3;20;1;1;good;398;18568;12;high;27049;45;no;yes;73;normal
+422;0<=X<200;existing paid;12;2028;4;2;30;1;1;good;695;6976;30;medium;78789;88;yes;no;17;normal
+423;0<=X<200;critical/other existing credit;12;958;2;3;47;2;2;good;324;4876;19;high;85526;82;yes;yes;27;normal
+424;no checking;delayed previously;21;1591;4;3;34;2;1;good;768;4580;26;low;139918;87;yes;no;47;normal
+425;0<=X<200;existing paid;12;2762;1;2;25;1;1;bad;783;9911;26;low;47220;83;no;no;2;normal
+426;0<=X<200;existing paid;19;2963;1;3;21;1;1;good;450;9982;1;high;47163;86;yes;yes;63;normal
+427;no checking;critical/other existing credit;28;2743;4;2;29;2;1;good;443;18634;4;high;135837;62;no;yes;62;normal
+428;no checking;critical/other existing credit;19;1225;4;3;46;2;1;good;338;15197;23;high;118126;43;yes;yes;100;normal
+429;no checking;existing paid;9;1313;1;4;20;1;1;good;408;21217;6;high;82486;66;no;no;19;normal
+430;<0;critical/other existing credit;18;1190;2;4;55;3;2;bad;341;7542;9;high;76277;57;no;no;17;normal
+431;no checking;existing paid;5;3448;1;4;74;1;1;good;485;18543;33;high;105245;60;no;yes;69;normal
+432;0<=X<200;existing paid;24;11328;2;3;29;2;1;bad;697;7259;20;medium;123332;67;yes;yes;39;normal
+433;<0;critical/other existing credit;6;1872;4;4;36;3;1;good;522;10084;26;high;23931;74;yes;no;82;normal
+434;no checking;critical/other existing credit;24;2058;4;2;33;2;1;good;432;6855;20;high;90116;61;yes;no;71;normal
+435;<0;existing paid;9;2278;3;2;25;1;1;good;462;13291;19;high;56633;79;no;no;81;normal
+436;0<=X<200;existing paid;12;1484;2;1;25;1;1;bad;514;22057;3;high;52913;62;no;yes;39;normal
+437;no checking;existing paid;6;660;2;4;23;1;1;good;534;20530;12;high;95776;42;yes;no;36;high
+438;no checking;critical/other existing credit;24;1287;4;4;37;2;1;good;308;16451;10;high;26991;79;no;yes;40;normal
+439;<0;critical/other existing credit;42;3394;4;4;65;2;1;good;373;1726;14;high;105092;89;no;no;45;normal
+440;>=200;all paid;12;609;4;1;26;1;1;bad;791;4424;28;low;142633;49;no;no;4;high
+441;no checking;existing paid;12;1884;4;4;39;1;1;good;552;16269;13;medium;148973;64;yes;yes;25;normal
+442;<0;existing paid;12;1620;2;3;30;1;1;good;529;12736;16;high;96556;91;no;yes;69;normal
+443;0<=X<200;delayed previously;20;2629;2;3;29;2;1;good;818;14747;14;low;63875;88;yes;yes;30;normal
+444;no checking;existing paid;13;767;4;4;41;1;2;bad;473;19459;3;high;63120;47;yes;no;76;normal
+445;0<=X<200;critical/other existing credit;48;5096;2;3;30;1;1;bad;467;2963;15;high;134060;94;yes;no;68;normal
+446;no checking;critical/other existing credit;9;1244;4;4;41;2;1;good;469;9912;7;high;111041;50;yes;no;88;normal
+447;<0;existing paid;36;1842;4;4;34;1;1;bad;692;6997;6;medium;129467;100;yes;yes;29;normal
+448;0<=X<200;existing paid;7;2576;2;2;35;1;1;good;493;10408;3;high;146328;44;no;no;73;normal
+449;>=200;existing paid;12;1424;3;4;55;1;1;good;816;24683;12;low;119490;97;yes;yes;68;normal
+450;0<=X<200;delayed previously;15;1512;3;3;61;2;1;bad;328;6309;26;high;127155;84;yes;yes;51;normal
+451;no checking;critical/other existing credit;36;11054;4;2;30;1;1;good;464;24228;10;high;29230;92;yes;yes;24;normal
+452;no checking;existing paid;6;518;3;1;29;1;1;good;721;17700;11;low;60778;94;no;no;14;normal
+453;no checking;no credits/all paid;12;2759;2;4;34;2;1;good;638;3633;22;medium;46833;76;no;no;69;normal
+454;no checking;existing paid;24;2670;4;4;35;1;1;good;795;23047;7;low;23625;95;no;yes;18;normal
+455;<0;existing paid;24;4817;2;3;31;1;1;bad;664;18167;31;medium;33088;98;no;no;42;normal
+456;no checking;existing paid;24;2679;4;1;29;1;1;good;641;21372;18;medium;104937;84;yes;yes;57;normal
+457;<0;critical/other existing credit;11;3905;2;2;36;2;2;good;799;5367;16;low;77361;77;yes;yes;83;normal
+458;<0;existing paid;12;3386;3;4;35;1;1;bad;810;18973;20;low;89229;68;no;no;12;normal
+459;<0;existing paid;6;343;4;1;27;1;1;good;626;9557;6;medium;136189;44;no;yes;82;normal
+460;no checking;existing paid;18;4594;3;2;32;1;1;good;516;7354;22;high;91265;48;no;yes;17;high
+461;<0;existing paid;36;3620;1;2;37;1;2;good;600;23004;13;medium;98718;98;no;no;30;normal
+462;<0;existing paid;15;1721;2;3;36;1;1;good;431;10120;31;high;61710;87;yes;yes;88;normal
+463;0<=X<200;existing paid;12;3017;3;1;34;1;1;good;369;19627;6;high;95876;41;no;yes;75;normal
+464;0<=X<200;existing paid;12;754;4;4;38;2;1;good;551;21781;18;medium;31949;40;no;yes;99;normal
+465;no checking;existing paid;18;1950;4;1;34;2;1;good;714;21080;21;low;69136;79;no;yes;23;normal
+466;<0;existing paid;24;2924;3;4;63;1;2;good;744;18362;1;low;112541;99;no;yes;81;normal
+467;<0;delayed previously;24;1659;4;2;29;1;1;bad;481;1413;13;high;62842;90;no;yes;1;normal
+468;no checking;delayed previously;48;7238;3;3;32;2;2;good;466;4962;26;high;27990;69;no;yes;79;normal
+469;no checking;delayed previously;33;2764;2;2;26;2;1;good;390;14599;29;high;148265;50;no;no;32;high
+470;no checking;delayed previously;25;4989;3;3;35;2;1;good;830;10968;11;low;31109;67;yes;no;9;normal
+471;0<=X<200;existing paid;24;3092;3;2;22;1;1;bad;338;11840;28;high;131356;83;yes;yes;15;normal
+472;<0;existing paid;6;448;4;4;23;1;1;bad;425;7931;34;high;129133;51;yes;yes;28;high
+473;<0;existing paid;9;654;4;3;28;1;1;bad;750;20701;30;low;2306;78;yes;no;24;normal
+474;no checking;existing paid;6;1238;4;4;36;1;2;good;472;6991;4;high;4849;65;yes;no;60;normal
+475;0<=X<200;critical/other existing credit;18;1245;4;2;33;1;1;bad;519;17022;26;high;13360;52;yes;no;35;high
+476;<0;no credits/all paid;18;3114;1;4;26;1;1;bad;357;9983;11;high;112072;98;no;no;86;normal
+477;no checking;existing paid;39;2569;4;4;24;1;1;good;775;14821;35;low;95767;47;no;no;27;high
+478;>=200;existing paid;24;5152;4;2;25;1;1;good;755;17219;17;low;55330;100;yes;yes;83;normal
+479;0<=X<200;existing paid;12;1037;3;4;39;1;1;good;660;3920;4;medium;52707;100;no;no;76;normal
+480;<0;critical/other existing credit;15;1478;4;4;44;2;2;good;300;10105;25;high;19689;93;yes;no;20;normal
+481;0<=X<200;critical/other existing credit;13;3810;1;1;23;1;1;good;686;10327;11;medium;30084;67;no;no;65;normal
+482;0<=X<200;existing paid;24;1201;4;1;26;1;1;good;647;23631;35;medium;41387;97;no;yes;85;normal
+483;<0;existing paid;30;3622;4;4;57;2;1;good;489;17585;34;high;75816;69;no;yes;49;normal
+484;no checking;delayed previously;15;960;3;2;30;2;1;good;804;7568;23;low;3642;48;no;yes;1;high
+485;no checking;critical/other existing credit;12;1163;4;4;44;1;1;good;490;15256;4;high;43137;78;no;yes;10;normal
+486;0<=X<200;delayed previously;6;1289;4;4;47;1;1;bad;807;13436;24;low;63260;70;no;yes;47;normal
+487;no checking;existing paid;12;3077;2;4;52;1;1;good;668;19533;3;medium;147510;97;yes;yes;59;normal
+488;no checking;existing paid;24;3757;4;4;62;1;1;good;708;24316;1;low;49442;60;yes;no;96;normal
+489;no checking;existing paid;10;1418;3;2;35;1;1;good;416;15651;29;high;104061;95;no;yes;62;normal
+490;no checking;existing paid;6;3518;2;3;26;1;1;good;433;18501;7;high;135066;86;yes;yes;86;normal
+491;no checking;critical/other existing credit;12;1934;2;2;26;2;1;good;357;20758;13;high;126844;73;no;no;18;normal
+492;0<=X<200;no credits/all paid;27;8318;2;4;42;2;1;bad;472;11633;34;high;100575;94;yes;yes;46;normal
+493;no checking;critical/other existing credit;6;1237;1;1;27;2;1;good;448;16725;12;high;2813;70;no;no;32;normal
+494;0<=X<200;existing paid;6;368;4;4;38;1;1;good;379;24598;10;high;94027;91;yes;no;27;normal
+495;<0;critical/other existing credit;12;2122;3;2;39;2;2;good;512;1289;32;high;124489;64;no;yes;92;normal
+496;<0;existing paid;24;2996;2;4;20;1;1;bad;502;19293;4;high;85381;51;yes;no;18;high
+497;0<=X<200;existing paid;36;9034;4;1;29;1;1;bad;528;11561;27;high;56276;40;no;no;39;high
+498;no checking;critical/other existing credit;24;1585;4;3;40;2;1;good;526;17569;35;high;42243;94;yes;no;49;normal
+499;0<=X<200;existing paid;18;1301;4;2;32;1;1;good;831;4241;32;low;61272;61;no;no;93;normal
+500;>=200;critical/other existing credit;6;1323;2;4;28;2;2;good;740;1305;23;low;66618;79;no;yes;82;normal
+501;<0;existing paid;24;3123;4;1;27;1;1;bad;701;10278;11;low;2920;76;no;no;44;normal
+502;<0;existing paid;36;5493;2;4;42;1;2;good;346;19479;9;high;107121;86;yes;yes;72;normal
+503;>=200;existing paid;9;1126;2;4;49;1;1;good;532;7290;29;high;77872;40;yes;no;54;normal
+504;0<=X<200;critical/other existing credit;24;1216;4;4;38;2;2;bad;604;7282;31;medium;82132;40;yes;no;95;normal
+505;<0;existing paid;24;1207;4;4;24;1;1;bad;825;18218;18;low;3093;96;no;no;34;normal
+506;no checking;existing paid;10;1309;4;4;27;1;1;bad;442;3125;9;high;13905;81;yes;yes;71;normal
+507;>=200;critical/other existing credit;15;2360;2;2;36;1;1;good;714;19640;4;low;122759;93;no;yes;36;normal
+508;0<=X<200;all paid;15;6850;1;2;34;1;2;bad;812;8117;3;low;31981;81;yes;yes;18;normal
+509;no checking;existing paid;24;1413;4;2;28;1;1;good;672;20728;25;medium;74903;60;yes;no;38;normal
+510;no checking;existing paid;39;8588;4;2;45;1;1;good;558;1752;15;medium;71821;54;yes;no;59;normal
+511;<0;existing paid;12;759;4;2;26;1;1;bad;770;22967;32;low;110200;56;yes;no;9;normal
+512;no checking;existing paid;36;4686;2;2;32;1;1;good;311;5111;26;high;83289;61;no;no;73;normal
+513;>=200;existing paid;15;2687;2;4;26;1;1;good;629;4589;7;medium;117506;77;yes;yes;72;normal
+514;0<=X<200;delayed previously;12;585;4;4;20;2;1;good;657;14829;22;medium;79513;74;yes;no;51;normal
+515;no checking;existing paid;24;2255;4;1;54;1;1;good;707;3630;15;low;139746;84;no;yes;35;normal
+516;<0;critical/other existing credit;6;609;4;3;37;2;1;good;672;1658;20;medium;51516;55;no;no;82;normal
+517;<0;critical/other existing credit;6;1361;2;4;40;1;2;good;307;14595;26;high;70212;47;yes;yes;5;high
+518;no checking;critical/other existing credit;36;7127;2;4;23;2;1;bad;421;1407;28;high;134498;86;yes;yes;14;normal
+519;<0;existing paid;6;1203;3;2;43;1;1;good;647;2099;30;medium;131970;56;no;no;92;normal
+520;no checking;critical/other existing credit;6;700;4;4;36;2;1;good;389;12853;9;high;91009;56;no;no;30;normal
+521;no checking;critical/other existing credit;24;5507;3;4;44;2;1;good;615;17605;1;medium;45816;93;no;yes;4;normal
+522;<0;existing paid;18;3190;2;2;24;1;1;bad;477;9801;26;high;5138;65;yes;no;39;normal
+523;<0;no credits/all paid;48;7119;3;4;53;2;2;bad;839;2094;4;low;92176;52;yes;no;84;normal
+524;no checking;existing paid;24;3488;3;4;23;1;1;good;340;1714;11;high;76945;56;yes;yes;64;normal
+525;0<=X<200;existing paid;18;1113;4;4;26;1;2;good;801;24878;0;low;5017;77;no;yes;25;normal
+526;0<=X<200;existing paid;26;7966;2;3;30;2;1;good;444;22488;24;high;11451;56;no;yes;28;normal
+527;no checking;critical/other existing credit;15;1532;4;3;31;1;1;good;500;5309;6;high;94863;87;no;yes;76;normal
+528;no checking;critical/other existing credit;4;1503;2;1;42;2;2;good;760;14458;23;low;11278;53;yes;no;66;normal
+529;<0;existing paid;36;2302;4;4;31;1;1;bad;846;16513;35;low;44764;84;no;yes;78;normal
+530;<0;existing paid;6;662;3;4;41;1;2;good;552;16549;2;medium;124030;45;yes;yes;22;high
+531;0<=X<200;existing paid;36;2273;3;1;32;2;2;good;689;8379;3;medium;133206;74;no;yes;31;normal
+532;0<=X<200;existing paid;15;2631;2;4;28;2;1;bad;555;11526;12;medium;63943;85;yes;no;23;normal
+533;no checking;delayed previously;12;1503;4;4;41;1;1;good;749;12987;30;low;96667;53;yes;yes;48;normal
+534;no checking;existing paid;24;1311;4;3;26;1;1;good;309;2760;8;high;55318;86;no;no;20;normal
+535;no checking;existing paid;24;3105;4;2;25;2;1;good;541;14812;13;high;104423;47;yes;yes;38;high
+536;>=200;critical/other existing credit;21;2319;2;1;33;1;1;bad;550;18850;2;high;104998;100;no;yes;55;normal
+537;<0;existing paid;6;1374;4;3;75;1;1;good;304;21222;27;high;61128;54;yes;no;68;normal
+538;0<=X<200;critical/other existing credit;18;3612;3;4;37;1;1;good;418;21011;14;high;22869;93;no;yes;79;normal
+539;<0;existing paid;48;7763;4;4;42;1;1;bad;673;5980;27;medium;6039;100;no;yes;88;normal
+540;>=200;existing paid;18;3049;1;1;45;1;1;good;364;19511;32;high;113935;66;yes;no;89;normal
+541;0<=X<200;existing paid;12;1534;1;1;23;1;1;bad;445;13094;8;high;11442;52;no;yes;1;high
+542;no checking;delayed previously;24;2032;4;4;60;2;1;good;523;3556;28;high;74788;88;yes;yes;7;normal
+543;<0;existing paid;30;6350;4;4;31;1;1;bad;538;5990;2;high;120729;70;no;yes;57;normal
+544;>=200;existing paid;18;2864;2;1;34;1;2;bad;476;17890;32;high;28586;92;no;yes;95;normal
+545;no checking;critical/other existing credit;13;1338;4;4;61;2;1;good;581;21249;23;medium;54053;95;no;no;12;normal
+546;<0;delayed previously;24;1333;4;2;43;2;2;bad;362;11381;31;high;87346;74;no;yes;5;normal
+547;no checking;critical/other existing credit;24;2022;4;4;37;1;1;good;516;8257;0;high;68087;99;yes;no;50;normal
+548;no checking;existing paid;24;1552;3;1;32;1;2;good;760;17282;6;low;144697;45;no;yes;42;normal
+549;<0;all paid;12;626;4;4;24;1;1;bad;404;1861;14;high;35397;44;no;no;12;high
+550;no checking;critical/other existing credit;48;8858;2;1;35;2;1;good;398;5844;13;high;59671;61;yes;yes;18;normal
+551;no checking;critical/other existing credit;12;996;4;4;23;2;1;good;810;16911;8;low;117214;97;yes;no;66;normal
+552;no checking;all paid;6;1750;2;4;45;1;2;good;684;4120;13;medium;67897;88;yes;yes;74;normal
+553;<0;existing paid;50;7463;1;1;34;2;1;bad;704;17202;4;low;137355;62;yes;no;79;normal
+554;0<=X<200;critical/other existing credit;12;1995;4;1;27;1;1;good;817;15225;14;low;139682;64;yes;no;94;normal
+555;0<=X<200;existing paid;9;1199;4;4;67;2;1;good;775;10146;28;low;15924;73;yes;yes;17;normal
+556;0<=X<200;existing paid;12;1331;2;1;22;1;1;bad;736;13932;17;low;114143;65;no;no;68;normal
+557;0<=X<200;no credits/all paid;18;2278;3;3;28;2;1;bad;322;7436;1;high;111253;86;yes;yes;71;normal
+558;no checking;no credits/all paid;21;5003;1;4;29;2;1;bad;757;17509;15;low;101297;44;no;yes;62;normal
+559;<0;all paid;24;3552;3;4;27;1;1;bad;382;23662;1;high;1869;65;yes;yes;41;normal
+560;0<=X<200;critical/other existing credit;18;1928;2;2;31;2;1;bad;444;14718;34;high;98088;59;no;yes;95;normal
+561;<0;existing paid;24;2964;4;4;49;1;2;good;384;1552;4;high;2014;45;no;yes;34;high
+562;<0;all paid;24;1546;4;4;24;1;1;bad;377;8205;25;high;11103;45;no;no;70;normal
+563;>=200;delayed previously;6;683;2;1;29;1;1;good;756;15236;34;low;111317;98;yes;yes;45;normal
+564;0<=X<200;existing paid;36;12389;1;4;37;1;1;bad;300;17742;29;high;83409;89;yes;yes;58;normal
+565;0<=X<200;delayed previously;24;4712;4;2;37;2;1;good;350;2156;24;high;24248;57;yes;yes;51;normal
+566;0<=X<200;delayed previously;24;1553;3;2;23;2;1;good;745;3271;29;low;9024;43;yes;yes;34;high
+567;<0;existing paid;12;1372;2;3;36;1;1;bad;748;9795;34;low;86947;56;no;yes;44;normal
+568;no checking;critical/other existing credit;24;2578;2;2;34;1;1;good;787;16340;22;low;92829;96;yes;yes;15;normal
+569;0<=X<200;existing paid;48;3979;4;1;41;2;2;good;333;14003;20;high;93708;53;no;no;78;normal
+570;<0;existing paid;48;6758;3;2;31;1;1;bad;647;4653;22;medium;87664;53;no;no;70;normal
+571;<0;existing paid;24;3234;4;4;23;1;1;bad;394;7875;19;high;144927;52;yes;yes;50;normal
+572;no checking;critical/other existing credit;30;5954;3;2;38;1;1;good;371;2155;22;high;86178;46;yes;no;32;high
+573;no checking;existing paid;24;5433;2;4;26;1;1;good;850;7495;16;low;102121;83;yes;yes;67;normal
+574;<0;existing paid;15;806;4;4;22;1;1;good;453;17121;8;high;21025;94;no;yes;3;normal
+575;0<=X<200;existing paid;9;1082;4;4;27;2;1;good;549;19296;4;high;136530;54;yes;yes;86;normal
+576;no checking;critical/other existing credit;15;2788;2;3;24;2;1;good;737;16482;2;low;64610;58;no;yes;86;normal
+577;0<=X<200;existing paid;12;2930;2;1;27;1;1;good;417;5903;9;high;71843;82;yes;yes;74;normal
+578;no checking;critical/other existing credit;24;1927;3;2;33;2;1;good;605;7763;2;medium;108237;86;no;no;51;normal
+579;0<=X<200;critical/other existing credit;36;2820;4;4;27;2;1;bad;567;23215;20;medium;131299;83;yes;no;67;normal
+580;no checking;existing paid;24;937;4;3;27;2;1;good;353;13203;10;high;6668;74;yes;no;76;normal
+581;0<=X<200;critical/other existing credit;18;1056;3;3;30;2;1;bad;535;12017;29;high;74233;56;no;no;93;normal
+582;0<=X<200;critical/other existing credit;12;3124;1;3;49;2;2;good;688;12371;3;medium;82982;74;yes;yes;48;normal
+583;no checking;existing paid;9;1388;4;2;26;1;1;good;700;13782;8;medium;107133;58;yes;no;17;normal
+584;0<=X<200;existing paid;36;2384;4;1;33;1;1;bad;602;13401;26;medium;11751;59;yes;yes;7;normal
+585;no checking;existing paid;12;2133;4;4;52;1;1;good;506;18978;21;high;47218;75;yes;no;13;normal
+586;<0;existing paid;18;2039;1;4;20;1;1;bad;528;13673;2;high;127649;74;yes;no;66;normal
+587;<0;critical/other existing credit;9;2799;2;2;36;2;2;good;374;10661;31;high;8352;71;yes;no;4;normal
+588;<0;existing paid;12;1289;4;1;21;1;1;good;734;22316;31;low;89835;97;yes;no;10;normal
+589;<0;existing paid;18;1217;4;3;47;1;1;bad;402;21298;12;high;98493;87;no;yes;88;normal
+590;<0;critical/other existing credit;12;2246;3;3;60;2;1;bad;721;16796;12;low;29927;83;no;no;17;normal
+591;<0;critical/other existing credit;12;385;4;3;58;4;1;good;605;1729;35;medium;102948;79;yes;no;52;normal
+592;0<=X<200;delayed previously;24;1965;4;4;42;2;1;good;397;20542;22;high;30493;63;yes;yes;6;normal
+593;no checking;existing paid;21;1572;4;4;36;1;1;good;634;21175;19;medium;32707;100;yes;yes;83;normal
+594;0<=X<200;existing paid;24;2718;3;4;20;1;1;bad;734;24479;29;low;139368;100;no;no;69;normal
+595;<0;all paid;24;1358;4;3;40;1;1;bad;746;13965;10;low;36842;56;no;yes;96;normal
+596;0<=X<200;all paid;6;931;1;1;32;1;1;bad;607;15110;15;medium;14261;46;yes;yes;74;normal
+597;<0;existing paid;24;1442;4;4;23;2;1;bad;548;12761;9;high;77709;82;no;yes;9;normal
+598;0<=X<200;no credits/all paid;24;4241;1;4;36;3;1;bad;465;10331;28;high;96985;89;yes;no;91;normal
+599;no checking;critical/other existing credit;18;2775;2;2;31;2;1;bad;780;1725;20;low;107616;40;yes;yes;77;normal
+600;no checking;delayed previously;24;3863;1;2;32;1;1;good;634;24061;23;medium;68173;74;yes;no;83;normal
+601;0<=X<200;existing paid;7;2329;1;1;45;1;1;good;841;17585;9;low;32781;71;yes;no;21;normal
+602;0<=X<200;existing paid;9;918;4;1;30;1;1;bad;405;1574;8;high;14652;75;no;no;24;normal
+603;0<=X<200;all paid;24;1837;4;4;34;1;1;bad;380;13397;17;high;6103;52;no;no;4;high
+604;no checking;existing paid;36;3349;4;2;28;1;1;bad;432;5848;26;high;26500;45;yes;yes;24;high
+605;>=200;existing paid;10;1275;4;2;23;1;1;good;437;3565;18;high;101336;97;no;no;59;normal
+606;<0;all paid;24;2828;4;4;22;1;1;good;483;19109;1;high;114499;53;no;yes;99;normal
+607;no checking;critical/other existing credit;24;4526;3;2;74;1;1;good;700;2846;30;medium;50393;76;yes;no;3;normal
+608;0<=X<200;existing paid;36;2671;4;4;50;1;1;bad;629;1213;2;medium;48406;87;no;yes;68;normal
+609;no checking;existing paid;18;2051;4;1;33;1;1;good;807;5799;34;low;64059;54;yes;no;40;normal
+610;no checking;existing paid;15;1300;4;4;45;1;2;good;368;3478;1;high;148026;86;yes;yes;48;normal
+611;<0;existing paid;12;741;4;3;22;1;1;bad;845;15496;24;low;83722;43;yes;no;54;normal
+612;>=200;existing paid;10;1240;1;4;48;1;2;bad;352;4355;3;high;13356;79;yes;no;35;normal
+613;<0;existing paid;22;3580;4;2;29;1;1;good;749;9521;32;low;129128;98;no;yes;95;normal
+614;<0;all paid;25;3873;1;4;22;1;1;good;504;5014;16;high;3187;55;yes;no;56;normal
+615;no checking;delayed previously;18;1808;4;1;22;1;1;bad;425;14325;5;high;78243;67;no;no;89;normal
+616;0<=X<200;no credits/all paid;48;12204;2;2;48;1;1;good;342;4416;12;high;36098;55;yes;no;40;normal
+617;0<=X<200;delayed previously;60;9157;2;2;27;1;1;good;410;3313;6;high;135678;43;yes;yes;77;normal
+618;<0;critical/other existing credit;6;3676;1;3;37;3;2;good;482;21940;6;high;58620;84;no;no;68;normal
+619;0<=X<200;existing paid;30;3441;2;4;21;1;1;bad;394;11438;33;high;127270;65;yes;no;46;normal
+620;no checking;existing paid;12;640;4;2;49;1;1;good;673;14960;16;medium;15387;67;no;yes;78;normal
+621;0<=X<200;critical/other existing credit;21;3652;2;3;27;2;1;good;819;23127;28;low;70463;71;no;yes;13;normal
+622;no checking;critical/other existing credit;18;1530;3;2;32;2;1;bad;659;22139;22;medium;134663;84;yes;yes;27;normal
+623;no checking;existing paid;48;3914;4;2;38;1;1;bad;580;13788;24;medium;92683;41;yes;yes;6;high
+624;<0;existing paid;12;1858;4;1;22;1;1;good;494;24646;5;high;63061;70;yes;yes;17;normal
+625;<0;existing paid;18;2600;4;4;65;2;1;bad;494;4574;8;high;82257;42;yes;no;36;high
+626;no checking;existing paid;15;1979;4;2;35;1;1;good;392;7630;28;high;62753;93;yes;no;99;normal
+627;>=200;existing paid;6;2116;2;2;41;1;1;good;360;21050;34;high;85774;47;yes;no;81;normal
+628;0<=X<200;all paid;9;1437;2;3;29;1;1;bad;350;20665;9;high;143159;63;no;yes;2;normal
+629;no checking;critical/other existing credit;42;4042;4;4;36;2;1;good;702;13170;10;low;24408;54;no;no;77;normal
+630;no checking;existing paid;9;3832;1;4;64;1;1;good;304;1829;17;high;125116;82;yes;yes;52;normal
+631;<0;existing paid;24;3660;2;4;28;1;1;good;765;17853;34;low;132208;70;no;yes;66;normal
+632;<0;all paid;18;1553;4;3;44;1;1;bad;833;12031;9;low;18413;48;no;no;52;normal
+633;0<=X<200;existing paid;15;1444;4;1;23;1;1;good;704;6924;14;low;114650;78;yes;yes;92;normal
+634;no checking;existing paid;9;1980;2;2;19;2;1;bad;812;23481;31;low;60500;84;yes;yes;43;normal
+635;0<=X<200;existing paid;24;1355;3;4;25;1;1;bad;532;12283;0;high;85514;41;no;no;90;normal
+636;no checking;existing paid;13;1485;4;4;47;3;2;good;823;14349;1;low;57358;47;yes;yes;22;high
+637;no checking;existing paid;24;1376;4;1;28;1;1;good;645;21016;21;medium;67197;46;no;yes;55;normal
+638;no checking;delayed previously;60;15653;2;4;21;2;1;good;345;10672;32;high;77240;95;yes;no;67;normal
+639;no checking;existing paid;12;1493;4;3;34;1;2;good;845;7476;8;low;17322;83;no;yes;99;normal
+640;<0;delayed previously;42;4370;3;2;26;2;2;bad;377;16835;16;high;114053;90;no;yes;60;normal
+641;<0;existing paid;18;750;4;1;27;1;1;bad;372;7095;16;high;7968;78;no;no;58;normal
+642;0<=X<200;existing paid;15;1308;4;4;38;2;1;good;548;15194;17;high;28518;81;no;no;12;normal
+643;no checking;existing paid;15;4623;3;2;40;1;1;bad;346;24699;22;high;52925;100;yes;no;88;normal
+644;no checking;critical/other existing credit;24;1851;4;2;33;2;1;good;420;24240;16;high;112900;96;yes;no;69;normal
+645;<0;critical/other existing credit;18;1880;4;1;32;2;1;good;513;11752;16;high;94422;55;no;yes;84;normal
+646;no checking;delayed previously;36;7980;4;4;27;2;1;bad;538;18159;17;high;2700;74;no;yes;39;normal
+647;<0;no credits/all paid;30;4583;2;2;32;2;1;good;355;24613;21;high;94782;69;yes;no;13;normal
+648;no checking;existing paid;12;1386;2;2;26;1;1;bad;649;7299;19;medium;24199;49;yes;yes;41;normal
+649;>=200;existing paid;24;947;4;3;38;1;2;bad;406;10699;30;high;6520;77;no;yes;57;normal
+650;<0;existing paid;13;729;4;4;40;1;2;bad;347;20776;2;high;110814;57;no;no;53;normal
+651;<0;existing paid;48;7476;4;1;50;1;1;good;636;4378;29;medium;124364;89;no;no;12;normal
+652;0<=X<200;existing paid;12;1922;4;2;37;1;1;bad;325;23636;30;high;15955;44;no;yes;13;high
+653;<0;existing paid;24;2303;4;1;45;1;1;bad;556;20318;10;medium;145989;92;no;no;74;normal
+654;0<=X<200;delayed previously;38;8622;2;4;42;4;1;bad;307;7316;16;high;65925;68;yes;no;97;normal
+655;no checking;critical/other existing credit;24;2346;4;3;35;2;1;good;552;16763;15;medium;108216;78;no;no;57;normal
+656;<0;existing paid;14;3973;1;4;22;1;1;good;602;4768;8;medium;71269;99;yes;yes;40;normal
+657;0<=X<200;existing paid;12;888;4;4;41;1;2;bad;355;11047;14;high;42458;73;yes;no;80;normal
+658;no checking;existing paid;48;10222;4;3;37;1;1;good;825;15335;2;low;90037;82;yes;yes;45;normal
+659;0<=X<200;no credits/all paid;30;4221;2;1;28;2;1;good;773;19787;10;low;100977;84;no;yes;35;normal
+660;0<=X<200;critical/other existing credit;19;6783;2;1;41;1;1;good;327;18974;29;high;44939;62;yes;yes;3;normal
+661;>=200;existing paid;12;1297;3;4;23;1;1;good;377;2942;10;high;30345;44;yes;no;5;high
+662;<0;existing paid;12;900;4;2;23;1;1;bad;515;19509;29;high;111107;69;yes;no;90;normal
+663;no checking;existing paid;21;2241;4;2;50;2;1;good;685;1819;19;medium;122866;45;yes;no;11;high
+664;0<=X<200;delayed previously;6;1050;4;1;35;2;1;good;664;18858;31;medium;70166;95;no;no;71;normal
+665;>=200;critical/other existing credit;6;1116;2;4;50;1;1;good;825;18540;20;low;98406;97;no;no;56;normal
+666;no checking;critical/other existing credit;24;6314;4;2;27;2;1;good;611;3139;1;medium;50298;100;yes;yes;10;normal
+667;0<=X<200;all paid;30;3496;4;2;34;1;2;good;306;21537;24;high;45942;85;yes;yes;34;normal
+668;no checking;all paid;48;3609;1;1;27;1;1;good;302;17201;2;high;4453;83;no;yes;67;normal
+669;<0;critical/other existing credit;12;4843;3;4;43;2;1;bad;662;2168;16;medium;103811;43;no;no;72;normal
+670;>=200;critical/other existing credit;30;3017;4;4;47;1;1;good;807;16046;32;low;55935;68;no;yes;31;normal
+671;no checking;critical/other existing credit;24;4139;3;3;27;2;1;good;573;1481;6;medium;123439;62;yes;yes;75;normal
+672;no checking;existing paid;36;5742;2;2;31;2;1;good;805;16560;14;low;9328;45;no;no;71;normal
+673;no checking;existing paid;60;10366;2;4;42;1;1;good;314;7462;26;high;16534;71;yes;no;66;normal
+674;no checking;critical/other existing credit;6;2080;1;2;24;1;1;good;491;2258;31;high;86280;81;yes;yes;70;normal
+675;no checking;delayed previously;21;2580;4;2;41;1;2;bad;784;21877;24;low;37320;57;no;yes;41;normal
+676;no checking;critical/other existing credit;30;4530;4;4;26;1;1;good;327;11924;9;high;50170;54;yes;no;63;normal
+677;no checking;critical/other existing credit;24;5150;4;4;33;1;1;good;338;6378;24;high;101546;79;no;no;32;normal
+678;0<=X<200;existing paid;72;5595;2;2;24;1;1;bad;572;8180;10;medium;81201;97;yes;no;20;normal
+679;<0;existing paid;25;2542;4;4;64;1;1;good;530;10400;25;high;9640;71;no;no;57;normal
+680;no checking;existing paid;19;1549;3;1;26;1;1;good;385;2429;33;high;137690;48;yes;yes;98;normal
+681;no checking;existing paid;6;1538;1;2;56;1;1;good;773;22169;25;low;133992;76;yes;yes;50;normal
+682;no checking;existing paid;12;2279;4;4;37;1;1;good;425;9667;30;high;44937;49;no;no;80;normal
+683;no checking;delayed previously;15;1478;4;3;33;2;1;good;836;20324;0;low;144279;59;no;yes;25;normal
+684;no checking;critical/other existing credit;24;5103;3;3;47;3;1;good;444;3489;25;high;142871;45;no;yes;12;high
+685;0<=X<200;delayed previously;36;9857;1;3;31;2;2;good;824;2439;29;low;71463;87;no;no;71;normal
+686;no checking;existing paid;63;6960;4;4;34;1;2;good;511;6570;1;high;94500;95;yes;yes;39;normal
+687;>=200;critical/other existing credit;10;1347;4;2;27;2;1;good;324;17370;30;high;38158;98;no;yes;17;normal
+688;0<=X<200;delayed previously;36;2862;4;3;30;1;1;good;693;1325;9;medium;85607;42;no;yes;45;normal
+689;no checking;existing paid;9;2753;3;4;35;1;1;good;366;13704;23;high;120639;81;yes;no;11;normal
+690;<0;existing paid;12;3651;1;3;31;1;2;good;532;16598;28;high;72696;50;no;no;70;normal
+691;<0;critical/other existing credit;15;975;2;3;25;2;1;good;408;22926;23;high;62510;82;no;yes;23;normal
+692;0<=X<200;existing paid;15;2631;3;2;25;1;1;good;445;24935;3;high;121076;56;yes;no;91;normal
+693;0<=X<200;existing paid;24;2896;2;1;29;1;1;good;410;7838;21;high;59692;71;no;no;70;normal
+694;<0;critical/other existing credit;6;5029;1;3;44;2;2;good;527;7770;19;high;131841;43;no;no;38;high
+695;no checking;existing paid;24;2284;4;2;28;1;1;good;410;4449;32;high;16810;43;no;yes;2;high
+696;no checking;existing paid;6;1236;2;4;50;1;1;good;769;10310;14;low;137198;56;no;yes;86;normal
+697;0<=X<200;existing paid;12;1103;4;3;29;2;1;good;333;8795;11;high;112718;80;no;no;84;normal
+698;no checking;critical/other existing credit;12;926;1;2;38;1;1;good;668;14805;26;medium;91932;58;no;yes;89;normal
+699;no checking;critical/other existing credit;18;1800;4;2;24;2;1;good;724;13315;14;low;1192;44;yes;yes;79;normal
+700;>=200;existing paid;15;1905;4;4;40;1;1;good;817;7494;23;low;37413;71;no;yes;93;normal
+701;no checking;existing paid;12;1123;4;4;29;1;1;bad;581;24111;23;medium;144888;61;yes;yes;72;normal
+702;<0;critical/other existing credit;48;6331;4;4;46;2;1;bad;619;6957;31;medium;40082;95;yes;yes;37;normal
+703;>=200;existing paid;24;1377;4;2;47;1;1;good;742;13795;21;low;66048;45;yes;no;49;normal
+704;0<=X<200;delayed previously;30;2503;4;2;41;2;1;good;614;3169;18;medium;124130;74;yes;yes;52;normal
+705;0<=X<200;existing paid;27;2528;4;1;32;1;2;good;676;12185;5;medium;51940;61;no;yes;33;normal
+706;no checking;existing paid;15;5324;1;4;35;1;1;good;588;18475;4;medium;41142;40;no;yes;22;high
+707;0<=X<200;existing paid;50;6995;3;2;24;1;1;bad;736;5670;5;low;37468;59;no;no;5;normal
+708;0<=X<200;no credits/all paid;12;2969;4;3;25;2;1;bad;576;24759;6;medium;142727;61;yes;no;18;normal
+709;0<=X<200;existing paid;9;1206;4;4;25;1;1;good;802;11425;22;low;141431;87;no;no;38;normal
+710;0<=X<200;existing paid;9;2118;2;2;37;1;2;good;815;10756;26;low;130048;94;no;yes;37;normal
+711;no checking;critical/other existing credit;18;629;4;3;32;2;1;good;649;10406;18;medium;43056;50;no;no;94;normal
+712;<0;all paid;6;1198;4;4;35;1;1;bad;745;11191;29;low;52831;52;yes;no;95;normal
+713;no checking;existing paid;21;2476;4;4;46;1;1;good;649;24396;35;medium;60191;98;yes;no;64;normal
+714;<0;critical/other existing credit;9;1138;4;4;25;2;1;good;436;8719;29;high;122948;81;no;no;10;normal
+715;0<=X<200;existing paid;60;14027;4;2;27;1;1;bad;542;14869;24;high;109117;42;yes;yes;79;normal
+716;no checking;critical/other existing credit;30;7596;1;4;63;2;1;good;842;5812;19;low;15671;48;yes;no;42;normal
+717;no checking;critical/other existing credit;30;3077;3;2;40;2;2;good;339;13573;16;high;28048;99;no;no;48;normal
+718;no checking;existing paid;19;1605;4;2;32;1;1;good;528;18782;3;high;26963;51;yes;yes;44;normal
+719;>=200;critical/other existing credit;24;3148;3;2;31;2;1;good;847;16752;14;low;44954;62;yes;yes;82;normal
+720;0<=X<200;no credits/all paid;20;6148;3;4;31;2;1;good;522;15846;32;high;96430;53;no;no;87;normal
+721;>=200;no credits/all paid;9;1337;4;2;34;2;1;bad;305;6438;28;high;1717;72;yes;yes;97;normal
+722;0<=X<200;all paid;6;433;4;2;24;1;2;bad;621;16777;8;medium;12676;57;yes;no;16;normal
+723;<0;existing paid;12;1228;4;2;24;1;1;bad;767;23673;16;low;136506;88;yes;yes;54;normal
+724;0<=X<200;existing paid;9;790;4;3;66;1;1;good;374;23841;29;high;119696;98;yes;yes;35;normal
+725;no checking;existing paid;28;2741;3;3;21;1;1;bad;303;16704;2;high;131830;80;yes;no;98;normal
+726;no checking;critical/other existing credit;6;267;2;2;41;2;1;good;417;4919;14;high;5994;48;yes;yes;28;high
+727;no checking;critical/other existing credit;15;1316;2;2;47;2;1;good;803;1502;30;low;5234;62;yes;no;2;normal
+728;<0;existing paid;18;1882;4;4;25;2;1;bad;740;13344;14;low;70300;49;yes;yes;94;normal
+729;0<=X<200;all paid;48;6416;4;3;59;1;1;bad;493;18570;3;high;44949;58;no;no;13;normal
+730;>=200;critical/other existing credit;24;1275;2;4;36;2;1;good;691;11255;19;medium;38405;100;no;yes;41;normal
+731;0<=X<200;delayed previously;25;6828;1;2;33;1;1;good;325;5640;30;high;35872;86;no;yes;80;normal
+732;<0;existing paid;24;1987;2;4;21;1;2;bad;734;22493;21;low;43215;44;no;yes;59;normal
+733;0<=X<200;existing paid;8;760;4;2;44;1;1;good;472;4272;8;high;24185;86;yes;yes;69;normal
+734;no checking;existing paid;24;2603;2;4;28;1;1;good;599;14798;13;medium;42153;91;no;yes;92;normal
+735;no checking;critical/other existing credit;4;3380;1;1;37;1;2;good;625;15487;16;medium;78535;62;no;no;53;normal
+736;0<=X<200;all paid;36;3990;3;2;29;1;1;good;709;15165;20;low;134653;69;yes;yes;45;normal
+737;0<=X<200;existing paid;24;11560;1;4;23;2;1;bad;417;20708;27;high;52717;64;yes;no;20;normal
+738;<0;existing paid;18;4380;3;4;35;1;2;good;524;10719;4;high;3763;67;yes;no;24;normal
+739;no checking;critical/other existing credit;6;6761;1;3;45;2;2;good;831;14580;31;low;93910;73;yes;no;61;normal
+740;0<=X<200;no credits/all paid;30;4280;4;4;26;2;1;bad;412;13065;0;high;56480;84;yes;yes;91;normal
+741;<0;all paid;24;2325;2;3;32;1;1;good;439;9325;13;high;119094;95;no;no;94;normal
+742;0<=X<200;all paid;10;1048;4;4;23;1;1;good;300;4491;1;high;12064;87;yes;yes;58;normal
+743;no checking;existing paid;21;3160;4;3;41;1;1;good;389;5233;14;high;77848;86;no;no;27;normal
+744;<0;all paid;24;2483;4;4;22;1;1;good;619;6305;18;medium;38548;64;no;no;26;normal
+745;<0;critical/other existing credit;39;14179;4;4;30;2;1;good;849;18287;18;low;7476;49;yes;no;7;high
+746;<0;critical/other existing credit;13;1797;3;1;28;2;1;good;438;9333;6;high;91101;53;no;no;42;normal
+747;<0;existing paid;15;2511;1;4;23;1;1;good;810;18158;23;low;3382;81;no;no;47;normal
+748;<0;existing paid;12;1274;3;1;37;1;1;bad;558;6904;2;medium;80698;96;yes;yes;53;normal
+749;no checking;existing paid;22;5596;1;3;26;1;1;good;309;9048;27;high;46095;85;no;no;59;normal
+750;no checking;existing paid;15;3029;2;2;33;1;1;good;560;22792;33;medium;130974;97;no;no;38;normal
+751;<0;existing paid;6;428;2;1;49;1;1;good;471;14175;12;high;28197;69;no;yes;69;normal
+752;<0;existing paid;18;976;1;2;23;1;1;bad;312;8124;18;high;128619;94;yes;yes;87;normal
+753;0<=X<200;existing paid;12;841;2;4;23;1;1;good;467;21412;13;high;23010;80;yes;yes;92;normal
+754;no checking;critical/other existing credit;30;5771;4;2;25;2;1;good;620;20814;0;medium;88923;64;yes;no;98;normal
+755;no checking;delayed previously;12;1555;4;4;55;2;2;bad;618;1688;14;medium;134962;53;no;no;53;normal
+756;<0;existing paid;24;1285;4;4;32;1;1;bad;628;8314;28;medium;131526;74;yes;no;15;normal
+757;>=200;critical/other existing credit;6;1385;1;1;74;3;2;good;849;16940;21;low;110162;91;no;no;96;normal
+758;>=200;critical/other existing credit;15;1271;3;4;39;2;1;bad;718;4373;4;low;121927;87;yes;no;26;normal
+759;no checking;existing paid;24;1393;2;2;31;1;1;good;394;2867;30;high;9026;73;no;no;48;normal
+760;<0;critical/other existing credit;12;691;4;3;35;2;1;bad;617;5314;19;medium;65925;49;yes;yes;95;normal
+761;no checking;critical/other existing credit;16;5380;1;4;59;1;1;good;535;4753;30;high;69842;74;yes;yes;19;normal
+762;<0;critical/other existing credit;18;2124;4;4;24;2;1;bad;633;8961;20;medium;34665;50;no;no;9;high
+763;<0;existing paid;12;2214;4;3;24;1;1;good;675;2200;20;medium;10277;50;yes;no;64;normal
+764;no checking;critical/other existing credit;21;12680;4;4;30;1;1;bad;758;16838;4;low;49008;60;no;no;93;normal
+765;no checking;critical/other existing credit;24;2463;4;3;27;2;1;good;436;18972;6;high;15683;60;yes;no;54;normal
+766;0<=X<200;existing paid;12;1155;3;3;40;2;1;good;846;6650;34;low;132742;61;yes;no;51;normal
+767;<0;existing paid;30;3108;2;4;31;1;1;bad;812;4912;8;low;149961;84;no;yes;39;normal
+768;no checking;existing paid;10;2901;1;4;31;1;1;good;595;2567;34;medium;79542;46;no;yes;4;high
+769;0<=X<200;critical/other existing credit;12;3617;1;4;28;3;1;good;619;9389;19;medium;55319;94;no;no;3;normal
+770;no checking;critical/other existing credit;12;1655;2;4;63;2;1;good;648;10213;5;medium;93067;56;yes;yes;64;normal
+771;<0;existing paid;24;2812;2;4;26;1;1;good;528;18038;4;high;148705;41;no;no;29;high
+772;<0;critical/other existing credit;36;8065;3;2;25;2;1;bad;569;20356;7;medium;69975;51;yes;no;11;high
+773;no checking;critical/other existing credit;21;3275;1;4;36;1;1;good;590;4926;32;medium;102158;96;no;no;97;normal
+774;no checking;critical/other existing credit;25;2370;4;4;52;2;1;good;464;24816;14;high;12577;81;no;yes;58;normal
+775;>=200;critical/other existing credit;12;1480;2;4;66;3;1;good;304;6006;14;high;78299;57;no;yes;75;normal
+776;<0;existing paid;24;1371;4;4;25;1;1;bad;678;3390;11;medium;21176;93;no;no;27;normal
+777;no checking;critical/other existing credit;36;3535;4;4;37;2;1;good;377;10308;5;high;64972;98;no;yes;97;normal
+778;<0;existing paid;18;3509;4;1;25;1;1;good;709;13378;17;low;121018;50;no;yes;21;high
+779;no checking;critical/other existing credit;36;5711;4;2;38;2;1;good;431;4075;5;high;20996;55;yes;no;39;normal
+780;0<=X<200;existing paid;18;3872;2;4;67;1;1;good;341;6792;29;high;101922;88;no;yes;95;normal
+781;0<=X<200;critical/other existing credit;39;4933;2;2;25;2;1;bad;388;19024;13;high;87598;90;yes;yes;46;normal
+782;no checking;critical/other existing credit;24;1940;4;4;60;1;1;good;701;13792;13;low;36931;57;no;no;66;normal
+783;0<=X<200;no credits/all paid;12;1410;2;2;31;1;1;good;595;10127;17;medium;125168;74;no;no;91;normal
+784;0<=X<200;existing paid;12;836;4;2;23;1;1;bad;594;23643;16;medium;124099;92;no;yes;36;normal
+785;0<=X<200;existing paid;20;6468;1;4;60;1;1;good;825;15637;35;low;35693;98;yes;no;75;normal
+786;0<=X<200;existing paid;18;1941;4;2;35;1;1;good;721;12730;19;low;109944;65;yes;yes;82;normal
+787;no checking;existing paid;22;2675;3;4;40;1;1;good;322;8210;3;high;18374;55;no;no;65;normal
+788;no checking;critical/other existing credit;50;2934;4;3;38;2;2;good;442;12407;21;high;82471;45;yes;no;63;normal
+789;0<=X<200;delayed previously;48;6224;4;4;50;1;1;bad;444;24701;5;high;46913;96;no;no;99;normal
+790;<0;critical/other existing credit;40;5998;4;3;27;1;1;bad;524;4189;1;high;124683;83;no;no;35;normal
+791;0<=X<200;existing paid;21;1188;2;4;39;1;2;bad;802;13240;34;low;45516;82;yes;yes;31;normal
+792;no checking;existing paid;25;6732;3;4;41;1;2;good;403;10418;27;high;88796;86;yes;no;28;normal
+793;no checking;critical/other existing credit;6;1221;1;2;27;2;1;good;338;23812;34;high;27069;86;yes;no;1;normal
+794;>=200;existing paid;24;2892;3;4;51;1;1;good;497;7671;17;high;119333;87;yes;no;25;normal
+795;no checking;existing paid;24;3062;4;3;32;1;1;good;690;4063;19;medium;85811;81;no;yes;43;normal
+796;no checking;existing paid;9;2301;2;4;22;1;1;good;478;11893;6;high;119028;51;yes;yes;84;normal
+797;<0;existing paid;18;7511;1;4;51;1;2;bad;747;2377;9;low;40178;99;yes;no;67;normal
+798;no checking;critical/other existing credit;12;1258;2;4;22;2;1;good;799;5960;29;low;33821;52;no;no;63;normal
+799;no checking;delayed previously;24;717;4;4;54;2;1;good;314;1211;12;high;17999;43;yes;no;51;normal
+800;0<=X<200;existing paid;9;1549;4;2;35;1;1;good;588;22836;29;medium;39712;78;yes;no;2;normal
+801;no checking;critical/other existing credit;25;1703;4;4;54;2;2;good;777;17553;25;low;34722;93;yes;no;82;normal
+802;0<=X<200;critical/other existing credit;18;1795;3;4;48;2;1;good;530;21983;6;high;11625;41;yes;no;64;normal
+803;<0;critical/other existing credit;20;4272;1;4;24;2;1;good;719;12756;18;low;7859;65;no;yes;74;normal
+804;no checking;critical/other existing credit;12;976;4;4;35;2;1;good;456;12763;24;high;111986;98;no;no;69;normal
+805;0<=X<200;existing paid;12;7472;1;2;24;1;1;good;849;15251;8;low;22839;66;yes;no;9;normal
+806;<0;existing paid;36;9271;2;1;24;1;1;bad;740;12222;29;low;28216;66;yes;no;2;normal
+807;0<=X<200;existing paid;6;590;3;3;26;1;1;good;396;9434;19;high;53953;54;no;no;34;high
+808;no checking;critical/other existing credit;12;930;4;4;65;4;1;good;710;23029;6;low;50522;47;yes;no;60;normal
+809;0<=X<200;all paid;42;9283;1;2;55;1;1;good;588;17373;20;medium;136958;46;yes;no;61;normal
+810;0<=X<200;no credits/all paid;15;1778;2;1;26;2;1;bad;553;14378;35;medium;112249;86;yes;yes;31;normal
+811;0<=X<200;existing paid;8;907;3;2;26;1;1;good;495;7770;5;high;8485;94;yes;yes;10;normal
+812;0<=X<200;existing paid;6;484;3;3;28;1;1;good;821;1606;29;low;148839;85;yes;yes;76;normal
+813;<0;critical/other existing credit;36;9629;4;4;24;2;1;bad;816;10406;7;low;113701;79;yes;yes;36;normal
+814;<0;existing paid;48;3051;3;4;54;1;1;bad;417;5631;27;high;103638;99;yes;yes;85;normal
+815;<0;existing paid;48;3931;4;4;46;1;2;bad;458;22827;26;high;13226;51;yes;yes;49;normal
+816;0<=X<200;delayed previously;36;7432;2;2;54;1;1;good;527;7742;10;high;94405;52;yes;no;70;normal
+817;no checking;existing paid;6;1338;1;4;62;1;1;good;515;24520;11;high;23588;82;no;no;49;normal
+818;no checking;critical/other existing credit;6;1554;1;2;24;2;1;good;314;10106;28;high;38019;56;no;no;3;normal
+819;<0;existing paid;36;15857;2;3;43;1;1;good;456;5346;16;high;66133;100;no;no;74;normal
+820;<0;existing paid;18;1345;4;3;26;1;1;bad;560;13246;26;medium;115444;56;yes;no;5;normal
+821;no checking;existing paid;12;1101;3;2;27;2;1;good;456;13811;5;high;118603;95;yes;no;90;normal
+822;>=200;existing paid;12;3016;3;1;24;1;1;good;346;14276;30;high;129585;75;no;yes;61;normal
+823;<0;existing paid;36;2712;2;2;41;1;2;bad;623;17724;25;medium;44395;60;yes;no;85;normal
+824;<0;critical/other existing credit;8;731;4;4;47;2;1;good;429;6082;32;high;126814;47;no;yes;90;normal
+825;no checking;critical/other existing credit;18;3780;3;2;35;2;1;good;710;15313;5;low;113599;44;yes;yes;26;high
+826;<0;critical/other existing credit;21;1602;4;3;30;2;1;good;394;14845;21;high;26939;65;no;no;72;normal
+827;<0;critical/other existing credit;18;3966;1;4;33;3;1;bad;591;7212;21;medium;1203;55;no;no;5;normal
+828;no checking;no credits/all paid;18;4165;2;2;36;2;2;bad;582;18547;12;medium;148616;75;no;no;15;normal
+829;<0;existing paid;36;8335;3;4;47;1;1;bad;368;8351;16;high;147971;67;yes;no;16;normal
+830;0<=X<200;delayed previously;48;6681;4;4;38;1;2;good;310;4810;1;high;30063;93;no;no;1;normal
+831;no checking;delayed previously;24;2375;4;2;44;2;2;good;553;11084;26;medium;91880;68;yes;no;16;normal
+832;<0;existing paid;18;1216;4;3;23;1;1;bad;849;8094;19;low;4748;86;yes;no;37;normal
+833;<0;no credits/all paid;45;11816;2;4;29;2;1;bad;433;14667;2;high;118269;51;yes;yes;3;high
+834;0<=X<200;existing paid;24;5084;2;4;42;1;1;good;322;24895;24;high;81764;76;yes;no;52;normal
+835;>=200;existing paid;15;2327;2;3;25;1;1;bad;645;17689;16;medium;109036;69;yes;no;47;normal
+836;<0;no credits/all paid;12;1082;4;4;48;2;1;bad;601;23123;1;medium;117525;62;yes;yes;95;normal
+837;no checking;existing paid;12;886;4;2;21;1;1;good;662;11073;34;medium;86679;55;yes;no;13;normal
+838;no checking;existing paid;4;601;1;3;23;1;2;good;695;13489;33;medium;126829;53;no;no;80;normal
+839;<0;critical/other existing credit;24;2957;4;4;63;2;1;good;517;13408;18;high;129216;49;no;yes;55;normal
+840;no checking;critical/other existing credit;25;2784;4;3;46;2;1;good;440;12028;3;high;134175;46;no;no;21;high
+841;<0;existing paid;36;5179;4;2;29;1;1;bad;509;24371;26;high;66901;84;yes;no;66;normal
+842;no checking;delayed previously;21;2993;3;2;28;2;1;good;759;3337;17;low;148175;91;yes;no;54;normal
+843;no checking;existing paid;18;1943;4;4;23;1;1;bad;655;22029;11;medium;99046;99;yes;no;27;normal
+844;no checking;all paid;24;1559;4;4;50;1;1;good;623;21114;17;medium;91012;100;yes;no;38;normal
+845;no checking;existing paid;18;3422;4;4;47;3;2;good;432;2486;18;high;79278;76;no;no;90;normal
+846;0<=X<200;existing paid;21;3976;2;3;35;1;1;good;426;16910;20;high;13391;68;yes;yes;58;normal
+847;no checking;existing paid;18;6761;2;4;68;2;1;bad;405;12571;15;high;103476;42;no;no;62;normal
+848;no checking;existing paid;24;1249;4;2;28;1;1;good;677;17145;21;medium;121721;54;yes;no;46;normal
+849;<0;existing paid;9;1364;3;4;59;1;1;good;350;8252;32;high;98537;75;no;yes;89;normal
+850;<0;existing paid;12;709;4;4;57;1;1;bad;328;4854;13;high;82159;86;yes;yes;11;normal
+851;<0;critical/other existing credit;20;2235;4;2;33;2;1;bad;761;24686;25;low;132040;85;no;no;72;normal
+852;no checking;critical/other existing credit;24;4042;3;4;43;2;1;good;595;19943;31;medium;36503;91;yes;yes;8;normal
+853;no checking;critical/other existing credit;16;1569;4;4;35;2;1;good;596;16800;16;medium;76403;58;no;no;97;normal
+854;<0;all paid;18;1442;4;4;32;2;2;bad;706;9836;16;low;65286;52;yes;no;71;normal
+855;no checking;delayed previously;36;10875;2;2;45;2;2;good;704;7641;21;low;75842;81;no;yes;64;normal
+856;no checking;existing paid;24;1474;4;3;33;1;1;good;645;22631;21;medium;105927;60;no;no;21;normal
+857;no checking;existing paid;10;894;4;3;40;1;1;good;719;22787;28;low;15908;76;yes;no;72;normal
+858;no checking;critical/other existing credit;15;3343;4;2;28;1;1;good;481;10867;17;high;38228;66;no;yes;63;normal
+859;<0;existing paid;15;3959;3;2;29;1;1;bad;300;13349;35;high;24386;94;yes;yes;85;normal
+860;no checking;existing paid;9;3577;1;2;26;1;2;good;670;2998;2;medium;29302;91;yes;yes;64;normal
+861;no checking;critical/other existing credit;24;5804;4;2;27;2;1;good;730;10800;0;low;61815;68;yes;yes;20;normal
+862;no checking;delayed previously;18;2169;4;2;28;1;1;bad;608;22875;22;medium;64344;59;no;no;8;normal
+863;<0;existing paid;24;2439;4;4;35;1;1;bad;436;6695;10;high;112603;64;no;yes;58;normal
+864;no checking;critical/other existing credit;27;4526;4;2;32;2;2;good;501;11100;8;high;62114;45;yes;yes;46;normal
+865;no checking;existing paid;10;2210;2;2;25;1;1;bad;735;14873;11;low;26525;75;yes;yes;31;normal
+866;no checking;existing paid;15;2221;2;4;20;1;1;good;612;12330;9;medium;80818;41;no;yes;93;normal
+867;<0;existing paid;18;2389;4;1;27;1;1;good;416;23868;1;high;115589;61;no;yes;9;normal
+868;no checking;critical/other existing credit;12;3331;2;4;42;1;1;good;543;16422;34;high;146406;71;no;no;15;normal
+869;no checking;existing paid;36;7409;3;2;37;2;1;good;836;24869;8;low;95715;55;yes;yes;94;normal
+870;<0;existing paid;12;652;4;4;24;1;1;good;374;2500;26;high;7644;57;yes;no;26;normal
+871;no checking;delayed previously;36;7678;2;4;40;2;1;good;685;24453;27;medium;102154;44;yes;yes;10;high
+872;>=200;critical/other existing credit;6;1343;1;4;46;2;2;good;509;10635;32;high;44469;93;yes;yes;29;normal
+873;<0;critical/other existing credit;24;1382;4;1;26;2;1;good;774;20681;1;low;107609;75;yes;yes;80;normal
+874;no checking;existing paid;15;874;4;1;24;1;1;good;717;5816;30;low;149447;69;no;yes;36;normal
+875;<0;existing paid;12;3590;2;2;29;1;2;good;646;17593;18;medium;66206;84;yes;yes;84;normal
+876;0<=X<200;critical/other existing credit;11;1322;4;4;40;2;1;good;828;11817;22;low;97462;58;no;yes;37;normal
+877;<0;all paid;18;1940;3;4;36;1;1;good;478;6952;23;high;84178;62;no;yes;86;normal
+878;no checking;existing paid;36;3595;4;2;28;1;1;good;481;11052;29;high;87724;73;yes;yes;71;normal
+879;<0;existing paid;9;1422;3;2;27;1;1;bad;324;7495;12;high;97393;52;no;no;23;high
+880;no checking;critical/other existing credit;30;6742;2;3;36;2;1;good;479;22399;26;high;128314;82;yes;yes;41;normal
+881;no checking;existing paid;24;7814;3;3;38;1;1;good;800;18656;18;low;77312;93;no;no;93;normal
+882;no checking;existing paid;25;9892;2;4;48;1;1;good;460;4425;28;high;76324;68;yes;yes;80;normal
+883;0<=X<200;critical/other existing credit;30;2181;4;4;36;2;1;good;476;2516;35;high;72196;75;yes;no;28;normal
+884;no checking;critical/other existing credit;19;1171;4;4;65;2;1;good;584;23283;7;medium;71014;61;no;yes;48;normal
+885;0<=X<200;existing paid;25;4326;3;3;43;1;1;bad;362;13537;35;high;140282;91;yes;yes;38;normal
+886;<0;existing paid;12;795;4;4;53;1;1;bad;455;8007;3;high;142994;91;no;yes;31;normal
+887;0<=X<200;critical/other existing credit;24;2825;4;3;34;2;2;good;768;24258;0;low;34340;86;yes;no;14;normal
+888;0<=X<200;existing paid;48;15672;2;2;23;1;1;bad;348;4883;2;high;40850;75;yes;no;97;normal
+889;no checking;critical/other existing credit;36;6614;4;4;34;2;1;good;383;8427;12;high;114711;48;yes;no;73;normal
+890;no checking;all paid;28;7824;3;4;40;2;2;good;660;4473;22;medium;12094;78;no;no;91;normal
+891;<0;critical/other existing credit;27;2442;4;4;43;4;2;good;447;24584;2;high;88959;90;no;yes;88;normal
+892;no checking;critical/other existing credit;15;1829;4;4;46;2;1;good;641;1345;0;medium;6741;58;yes;yes;77;normal
+893;<0;critical/other existing credit;12;2171;4;4;38;2;1;good;775;6210;33;low;112585;77;no;yes;90;normal
+894;0<=X<200;critical/other existing credit;36;5800;3;4;34;2;1;good;362;17235;29;high;123564;45;yes;no;29;high
+895;no checking;critical/other existing credit;18;1169;4;3;29;2;1;good;659;4240;28;medium;69798;91;no;yes;51;normal
+896;no checking;delayed previously;36;8947;3;2;31;1;2;good;626;10854;31;medium;117026;86;no;no;49;normal
+897;<0;existing paid;21;2606;4;4;28;1;1;good;440;18066;24;high;111130;54;yes;no;43;normal
+898;no checking;critical/other existing credit;12;1592;3;2;35;1;1;good;514;20763;4;high;23164;96;yes;no;92;normal
+899;no checking;existing paid;15;2186;1;4;33;1;1;good;734;18833;14;low;31257;59;yes;no;92;normal
+900;<0;existing paid;18;4153;2;3;42;1;1;bad;617;18214;25;medium;146283;48;yes;no;72;normal
+901;<0;critical/other existing credit;16;2625;2;4;43;1;1;bad;331;16196;10;high;96989;71;yes;yes;87;normal
+902;no checking;critical/other existing credit;20;3485;2;4;44;2;1;good;584;17536;24;medium;137304;43;no;no;93;normal
+903;no checking;critical/other existing credit;36;10477;2;4;42;2;1;good;604;10053;1;medium;53691;89;no;no;5;normal
+904;no checking;existing paid;15;1386;4;2;40;1;1;good;728;12895;11;low;80768;57;yes;yes;42;normal
+905;no checking;existing paid;24;1278;4;1;36;1;1;good;776;4052;19;low;15026;44;yes;no;7;high
+906;<0;existing paid;12;1107;2;2;20;1;2;good;585;17214;22;medium;31908;59;yes;no;42;normal
+907;<0;existing paid;21;3763;2;2;24;1;1;good;443;2187;20;high;20610;62;no;yes;36;normal
+908;0<=X<200;existing paid;36;3711;2;2;27;1;1;good;723;8822;24;low;64185;50;yes;yes;27;high
+909;no checking;delayed previously;15;3594;1;2;46;2;1;good;318;24911;0;high;73567;76;yes;yes;58;normal
+910;0<=X<200;existing paid;9;3195;1;2;33;1;1;good;317;10360;4;high;37182;61;no;no;46;normal
+911;no checking;delayed previously;36;4454;4;4;34;2;1;good;670;18684;30;medium;117136;97;no;yes;66;normal
+912;0<=X<200;critical/other existing credit;24;4736;2;4;25;1;1;bad;474;7852;24;high;132642;43;no;yes;25;high
+913;0<=X<200;existing paid;30;2991;2;4;25;1;1;good;493;8621;4;high;20288;68;no;yes;73;normal
+914;no checking;existing paid;11;2142;1;2;28;1;1;good;801;22600;30;low;79824;83;yes;no;27;normal
+915;<0;all paid;24;3161;4;2;31;1;1;bad;412;1969;8;high;85425;73;no;yes;1;normal
+916;0<=X<200;no credits/all paid;50;19646;1;2;32;1;1;bad;413;18927;17;high;1917;52;no;no;87;normal
+917;no checking;existing paid;10;2848;1;2;32;1;2;good;521;15314;5;high;76602;81;yes;no;74;normal
+918;<0;existing paid;6;14896;1;4;68;1;1;bad;563;5558;25;medium;65575;48;yes;yes;42;normal
+919;<0;existing paid;24;2359;1;1;33;1;1;bad;354;24364;23;high;73518;81;yes;no;52;normal
+920;<0;existing paid;24;3345;4;2;39;1;1;bad;757;24186;7;low;40104;70;no;no;25;normal
+921;no checking;critical/other existing credit;18;1817;4;2;28;2;1;good;461;12743;30;high;17999;46;yes;yes;54;normal
+922;no checking;delayed previously;48;12749;4;1;37;1;1;good;679;19933;14;medium;142013;43;no;no;67;normal
+923;<0;existing paid;9;1366;3;4;22;1;1;bad;386;6899;10;high;62169;58;no;yes;6;normal
+924;0<=X<200;existing paid;12;2002;3;4;30;1;2;good;354;18825;5;high;130744;81;no;no;58;normal
+925;<0;all paid;24;6872;2;1;55;1;1;bad;775;2325;9;low;111684;69;yes;no;70;normal
+926;<0;all paid;12;697;4;2;46;2;1;bad;477;11993;1;high;60821;70;no;yes;53;normal
+927;<0;critical/other existing credit;18;1049;4;4;21;1;1;good;690;7964;20;medium;136601;74;yes;yes;66;normal
+928;<0;existing paid;48;10297;4;4;39;3;2;bad;648;22685;30;medium;13192;96;yes;no;58;normal
+929;no checking;existing paid;30;1867;4;4;58;1;1;good;307;13523;19;high;75102;60;yes;no;82;normal
+930;<0;delayed previously;12;1344;4;2;43;2;2;good;612;14231;8;medium;115894;100;no;yes;87;normal
+931;<0;existing paid;24;1747;4;1;24;1;1;good;742;15252;1;low;87795;70;no;no;2;normal
+932;0<=X<200;existing paid;9;1670;4;2;22;1;1;bad;627;13840;8;medium;67677;58;no;no;76;normal
+933;no checking;critical/other existing credit;9;1224;3;1;30;2;1;good;353;9043;15;high;136699;70;yes;no;22;normal
+934;no checking;critical/other existing credit;12;522;4;4;42;2;2;good;538;15410;27;high;135327;92;no;no;37;normal
+935;<0;existing paid;12;1498;4;1;23;1;1;good;528;17656;7;high;137285;71;no;yes;20;normal
+936;0<=X<200;delayed previously;31;2046;4;3;30;2;1;bad;350;23056;25;high;103412;41;no;yes;24;high
+937;>=200;existing paid;9;745;3;2;28;1;1;bad;563;11306;30;medium;20404;98;no;yes;84;normal
+938;0<=X<200;existing paid;6;2063;4;3;30;1;1;good;717;6389;16;low;117545;91;no;yes;65;normal
+939;0<=X<200;existing paid;60;6288;4;4;42;1;1;bad;395;3672;29;high;24989;49;yes;yes;65;normal
+940;no checking;critical/other existing credit;24;6842;2;4;46;2;2;good;387;18291;19;high;109106;41;yes;yes;81;normal
+941;no checking;existing paid;12;3527;2;3;45;1;2;good;377;19388;22;high;25519;41;yes;no;1;high
+942;no checking;existing paid;10;1546;3;2;31;1;2;good;587;7904;18;medium;23439;99;yes;yes;94;normal
+943;no checking;existing paid;24;929;4;2;31;1;1;good;419;4913;16;high;119570;63;no;no;3;normal
+944;no checking;critical/other existing credit;4;1455;2;1;42;3;2;good;790;6251;8;low;15995;56;yes;no;46;normal
+945;<0;existing paid;15;1845;4;1;46;1;1;good;751;11956;11;low;24559;71;no;no;55;normal
+946;0<=X<200;no credits/all paid;48;8358;1;1;30;2;1;good;799;3675;10;low;90049;55;yes;yes;75;normal
+947;<0;all paid;24;3349;4;4;30;1;2;bad;464;4810;20;high;137093;55;yes;no;88;normal
+948;no checking;existing paid;12;2859;4;4;38;1;1;good;481;5455;4;high;99000;85;yes;yes;86;normal
+949;no checking;existing paid;18;1533;4;1;43;1;2;bad;768;15684;32;low;40350;78;no;no;64;normal
+950;no checking;existing paid;24;3621;2;4;31;2;1;bad;306;24981;25;high;26517;92;no;no;45;normal
+951;0<=X<200;critical/other existing credit;18;3590;3;3;40;3;2;good;629;2935;14;medium;90132;70;yes;yes;26;normal
+952;<0;delayed previously;38;2287;2;1;24;2;1;bad;450;9458;6;high;60546;82;no;no;77;normal
+953;0<=X<200;existing paid;24;4113;3;4;28;1;1;bad;384;9179;31;high;106686;63;yes;no;65;normal
+954;no checking;existing paid;36;10974;4;2;26;2;1;bad;446;3628;29;high;89151;40;yes;no;24;high
+955;<0;existing paid;12;1893;4;4;29;1;1;good;680;13545;25;medium;4327;50;yes;no;74;normal
+956;<0;critical/other existing credit;25;1313;4;4;57;2;1;good;847;8626;10;low;121318;94;no;yes;35;normal
+957;>=200;critical/other existing credit;30;3656;4;4;49;2;1;good;584;9733;14;medium;116945;60;yes;no;24;normal
+958;0<=X<200;critical/other existing credit;9;1154;2;4;37;3;1;good;381;6449;4;high;47830;43;yes;no;28;high
+959;<0;existing paid;28;4006;3;2;45;1;1;bad;813;22875;7;low;53446;46;yes;yes;100;normal
+960;0<=X<200;existing paid;24;3069;4;4;30;1;1;good;822;20401;27;low;147232;65;no;no;80;normal
+961;no checking;critical/other existing credit;6;1740;2;2;30;2;1;good;685;21458;25;medium;141148;86;yes;no;16;normal
+962;0<=X<200;delayed previously;21;2353;1;4;47;2;1;good;770;10886;21;low;70341;89;no;no;59;normal
+963;no checking;existing paid;15;3556;3;2;29;1;1;good;418;15309;31;high;32085;51;yes;no;81;normal
+964;no checking;existing paid;24;2397;3;2;35;2;1;bad;695;21795;20;medium;56571;70;no;yes;54;normal
+965;0<=X<200;existing paid;6;454;3;1;22;1;1;good;831;1861;16;low;146787;56;yes;no;79;normal
+966;0<=X<200;existing paid;30;1715;4;1;26;1;1;good;560;13275;12;medium;129308;72;yes;yes;16;normal
+967;0<=X<200;critical/other existing credit;27;2520;4;2;23;2;1;bad;555;15988;33;medium;6750;50;no;no;15;high
+968;no checking;existing paid;15;3568;4;2;54;1;1;good;525;11260;3;high;114931;67;no;no;98;normal
+969;no checking;existing paid;42;7166;2;4;29;1;1;good;352;17036;33;high;79768;71;yes;no;11;normal
+970;<0;critical/other existing credit;11;3939;1;2;40;2;2;good;799;11726;29;low;36903;40;no;yes;65;normal
+971;0<=X<200;existing paid;15;1514;4;2;22;1;1;good;805;4574;4;low;92036;86;yes;no;79;normal
+972;no checking;existing paid;24;7393;1;4;43;1;2;good;663;1407;20;medium;88954;67;yes;no;90;normal
+973;<0;all paid;24;1193;1;4;29;2;1;bad;579;3865;30;medium;84014;92;yes;yes;68;normal
+974;<0;existing paid;60;7297;4;4;36;1;1;bad;457;20077;20;high;118305;81;no;yes;43;normal
+975;no checking;critical/other existing credit;30;2831;4;2;33;1;1;good;358;24397;32;high;33101;46;yes;yes;69;normal
+976;>=200;existing paid;24;1258;3;3;57;1;1;good;427;1832;33;high;3775;41;no;yes;99;normal
+977;0<=X<200;existing paid;6;753;2;3;64;1;1;good;414;4283;15;high;112497;81;yes;no;13;normal
+978;0<=X<200;delayed previously;18;2427;4;2;42;2;1;good;508;14911;13;high;46619;63;no;no;10;normal
+979;no checking;delayed previously;24;2538;4;4;47;2;2;bad;825;11323;33;low;58124;43;no;no;75;normal
+980;0<=X<200;all paid;15;1264;2;2;25;1;1;bad;820;21303;24;low;66149;83;yes;no;82;normal
+981;0<=X<200;critical/other existing credit;30;8386;2;2;49;1;1;bad;536;8323;4;high;27616;58;no;yes;98;normal
+982;no checking;existing paid;48;4844;3;2;33;1;1;bad;580;11954;2;medium;62799;65;yes;no;41;normal
+983;>=200;existing paid;22;3117;1;1;28;1;1;good;658;2879;20;medium;91221;50;yes;no;50;normal
+984;<0;existing paid;36;8229;2;2;26;1;2;bad;500;17101;33;high;115879;79;yes;no;87;normal
+985;no checking;critical/other existing credit;24;2028;2;2;30;2;1;good;577;1436;30;medium;26479;89;yes;no;71;normal
+986;<0;critical/other existing credit;15;1433;4;3;25;2;1;good;534;8646;24;high;100165;82;yes;yes;59;normal
+987;>=200;no credits/all paid;42;6289;2;1;33;2;1;good;793;5643;5;low;56863;50;no;no;39;high
+988;no checking;existing paid;13;1409;2;4;64;1;1;good;303;24354;9;high;83569;84;yes;no;3;normal
+989;<0;existing paid;24;6579;4;2;29;1;1;good;741;16663;31;low;147480;42;no;no;76;normal
+990;0<=X<200;critical/other existing credit;24;1743;4;2;48;2;1;good;328;23683;6;high;17351;51;no;yes;7;high
+991;no checking;critical/other existing credit;12;3565;2;1;37;2;2;good;408;9755;10;high;136203;42;yes;yes;49;normal
+992;no checking;all paid;15;1569;4;4;34;1;2;good;374;19952;4;high;45825;81;no;no;26;normal
+993;<0;existing paid;18;1936;2;4;23;2;1;good;445;17869;24;high;12349;66;yes;no;33;normal
+994;<0;existing paid;36;3959;4;3;30;1;1;good;427;1348;33;high;45254;88;no;no;48;normal
+995;no checking;existing paid;12;2390;4;3;50;1;1;good;341;14595;9;high;39225;93;no;yes;79;normal
+996;no checking;existing paid;12;1736;3;4;31;1;1;good;655;21621;17;medium;13453;41;no;no;2;high
+997;<0;existing paid;30;3857;4;4;40;1;1;good;340;24133;22;high;78694;88;yes;no;71;normal
+998;no checking;existing paid;12;804;4;4;38;1;1;good;333;24705;35;high;16735;55;no;no;32;normal
+999;<0;existing paid;45;1845;4;4;23;1;1;bad;316;6095;4;high;147902;41;yes;yes;4;high
+1000;0<=X<200;critical/other existing credit;45;4576;3;4;27;1;1;good;452;22864;17;high;48893;99;no;no;20;normal
